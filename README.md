@@ -1,38 +1,57 @@
 # Island planner
 
-A 26-week planner that plays like a game. Finished tasks lay bricks on a 3D island. It also has a gym coach, a kitchen, a school desk and a study game.
+A planner that plays like a game. You say what you are working on, it builds a day-by-day plan, and every task you finish lays bricks on your own 3D island.
 
-This repo is public and holds only the app. **No personal data belongs here.** Your plan lives in your browser and, if you want it on every device, in a separate private repo.
+**[Open the planner](https://cf028.github.io/planner/)** or **[try a sample island](https://cf028.github.io/planner/?demo)**. It is free, with nothing to install and no account.
 
-## Put it online
+![A small voxel island with a windmill, library, garage, clock tower and cabin](docs/island.jpg)
 
-1. Open **Settings > Pages** in this repo.
-2. Under **Build and deployment**, choose **Deploy from a branch**, then `main` and `/ (root)`, and save.
-3. After a minute or two the site is at `https://<your GitHub name>.github.io/planner/`.
+## Start in two minutes
 
-## Open your plan
+1. Open the planner and choose **Make my plan**.
+2. Fill in one short form.
+3. Choose **Build my island**. Your first tasks are waiting on the Today page.
 
-Drop `planner-backup.json` on the first screen. That browser remembers it.
-
-## Use it on every device
-
-1. Make a **private** repo called `planner-data`.
-2. Make a fine-grained GitHub token for that repo only, with Contents set to read and write.
-3. On the site, open **Site settings** at the bottom, paste the token and connect. Do the same on your phone.
-
-The site refuses to sync to a public repo. The token stays in the browser you type it into.
-
-## Claude on the site
-
-The school desk, study questions and screenshot reader need a Claude API key, added in **Site settings**. API use is billed separately from a Claude subscription. Everything else works without it.
-
-## Files
-
-| File | What it does |
+| It asks for | Needed? |
 |---|---|
-| `index.html` | Page, Today view and shared code |
-| `extras.js` | Body, Kitchen, School, Plan |
-| `island.js` | 3D island |
-| `host.js` | Storage, sync, Claude and settings for this site |
-| `gym.json`, `coach.mp3` | Workouts and coach voice |
-| `vendor/` | Third-party libraries |
+| Start date, length, weekly day off, time per day | Yes, and all are filled in for you |
+| Which parts you want: School, Fitness, Meals, Life | At least one, or a goal of your own |
+| Your own goals and how often you want to work on them | Optional |
+| Your classes | Only for School |
+| Gym sessions, lifting experience, step goal | Only for Fitness |
+| Age, height, weight, diet | Only for Meals, to size the recipes |
+
+![The setup form](docs/setup.jpg)
+
+## What it does
+
+- **Today:** a few main quests, some side quests, steps, water and a quick check-in.
+- **Body:** three gym sessions with sets, reps, how-to pictures and a voice coach.
+- **Kitchen:** pick your ingredients and get full recipes, portions and a shopping list.
+- **School:** grades, projections, syllabus dates and a study game that brings back what you missed.
+- **Plan:** every week and goal in one place.
+- **Island:** landmarks, creatures and finds you have earned.
+
+There are no streaks. If you miss a day, nothing is lost.
+
+## Your privacy
+
+- Your plan is saved in your own browser. There is no server and no tracking.
+- To use it on more than one device, you can sync through a private GitHub repo that you own.
+- Claude features are optional and use your own API key. When you use one, the text or files you give it are sent to Anthropic.
+
+## Learn more
+
+- [User guide](docs/GUIDE.md): changing your plan, backups, sync, Claude and fixing problems
+- [How it works](docs/HOW-IT-WORKS.md): the code, the data and the design choices
+- [Contributing](CONTRIBUTING.md): running it on your computer, reporting problems and making changes
+
+## Good to know
+
+- Recipes and weights are in US units.
+- Meal portions are estimates that aim to keep an adult about the same size. They are not medical advice, and the app does not make weight-loss plans.
+- The gym sessions need a full gym.
+
+## Credits
+
+Designed by [Charlotte Filer](https://charlottefiler.com) and built with [Claude](https://claude.ai). Third-party libraries and fonts are listed in [vendor/NOTICE.md](vendor/NOTICE.md).
