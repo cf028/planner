@@ -1,0 +1,4 @@
+# never commit personal data here
+planner.json
+planner-backup*.json
+.env
