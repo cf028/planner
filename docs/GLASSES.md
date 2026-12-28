@@ -36,6 +36,7 @@ Muse can connect to GitHub. The planner keeps a page for it in your private repo
 | Add a date | History essay due March 5, worth 20 percent. Dentist Friday 3 to 4 pm. |
 | Log your day | 9,000 steps. Drank two glasses of water. Slept seven hours. |
 | Log food | I ate breakfast. I had two tacos. |
+| Money | Spent 12.50 on lunch. Paid rent. How much can I spend? |
 | Take supplements | Took my creatine |
 | Train | What is my workout? Bench 30 for 8. Next set 7. Finished workout. |
 | Study | Quiz me. Answer B. |
@@ -45,5 +46,7 @@ Muse can connect to GitHub. The planner keeps a page for it in your private repo
 ## How it works
 
 `TODAY.md` holds the next eight days in plain words. `MUSE.md` tells the assistant how to use it. A change is a GitHub issue with one sentence per line. The helper carries it out, replies with a comment and closes the issue. Label an issue `keep` if you want the helper to leave it alone.
+
+Your spending is not in `TODAY.md`, but if you ask a money question, the answer is posted as a comment in your private repo.
 
 Your tasks, meals, workouts, supplements and calendar events are in that page, so connect only assistants you trust with them. The helper runs code from the public planner repo, so use a copy you trust. GitHub gives free accounts a monthly allowance of Action minutes, and each change uses about one.

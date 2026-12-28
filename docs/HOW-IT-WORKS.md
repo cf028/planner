@@ -25,6 +25,7 @@ flowchart LR
 | `time.js`, `calendar.js` | Plan page, calendar files and Google Calendar |
 | `train.js` | Body page, body map and the coach |
 | `food.js` | Kitchen |
+| `purse.js`, `money.js` | Money rules, and the Money page |
 | `extras.js` | School page and the steps and water trackers |
 | `help.js`, `talk.js`, `shop.js` | Getting back on track, hands-free mode, paint shop |
 | `island.js` | The voxel island, drawn with three.js |
@@ -48,6 +49,7 @@ A plan is a set of small documents, each with a path. A backup is all of them in
 | `state/meals`, `state/lifts`, `state/cards`, `state/study`, `state/game` | Menus, gym log, study questions and crates |
 | `state/schedule`, `state/events` | Weekly commitments, preferences and one-time events |
 | `state/train`, `state/supps` | Training choices and supplements |
+| `state/purse`, `money/<month>` | Budgets, bills, goals and accounts, and what was spent |
 | `checkins/<month>` | Steps, water, meals, supplements, sleep and notes by day |
 | `desk/<id>` | Feedback from the school desk |
 

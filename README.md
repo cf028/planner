@@ -30,6 +30,7 @@ A planner that plays like a game. You say what you are working on, it builds a d
 - **Body:** workouts built around your goal and the muscles you want to bring up. Log reps and weight, get the next weight suggested, and watch a body map fill in. A coach talks you through it.
 - **Kitchen:** recipes and a shopping list that follow your allergies and food rules, from vegan to kosher to nut-free.
 - **School:** grades, syllabus dates and a study game. Study time is booked backwards from every exam, paper, reading and problem set.
+- **Money:** what is free to spend today, budgets, bills, savings goals, debts, shared costs and bank files. No bank login.
 - **Plan:** a calendar that fits study, meals, training and supplements around your own events. It reads and writes calendar files, and can sync with Google Calendar.
 - **Island:** landmarks, creatures and a paint shop. Each new stretch gets an island with a different look.
 - **Talk to it:** ask what is next, tick things off or log a set by voice, through earbuds or glasses.
@@ -57,6 +58,7 @@ There are no streaks. If you miss a day, nothing is lost.
 - Recipes and weights are in US units.
 - Meal portions are estimates that aim to keep an adult about the same size. They are not medical advice, and the app does not make weight-loss plans.
 - Workouts, food and supplement timing are general information for healthy adults. Check with a clinician or pharmacist if you have a condition, take medicine or are pregnant.
+- Money tools do the sums on what you type in. They are not financial advice.
 - Always read labels if you have an allergy.
 
 ## Credits

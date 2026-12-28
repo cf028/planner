@@ -1,6 +1,6 @@
 // Runs inside a GitHub Action in someone's PRIVATE planner repo. It reads new issues and INBOX.md,
 // applies them to planner.json with the same code the website uses, answers, and refreshes TODAY.md.
-const fs=require('fs'),path=require('path');require(path.join(__dirname,'../core.js'));require(path.join(__dirname,'../voice.js'));
+const fs=require('fs'),path=require('path');require(path.join(__dirname,'../core.js'));require(path.join(__dirname,'../purse.js'));require(path.join(__dirname,'../voice.js'));
 const C=globalThis.PlannerCore,V=globalThis.PlannerVoice,REPO=process.env.GITHUB_REPOSITORY,API=process.env.PLANNER_API||'https://api.github.com';
 const gh=async(p,o={})=>{const r=await fetch(API+p,{...o,headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+process.env.GH_TOKEN,'User-Agent':'island-planner'}});if(!r.ok){const e=new Error('GitHub '+r.status+' on '+p);e.status=r.status;throw e}return r.status==204?null:r.json()};
 const read=async f=>{try{const r=await gh(`/repos/${REPO}/contents/${f}`);let t=r.content;if(!t&&r.size)t=(await gh(`/repos/${REPO}/git/blobs/${r.sha}`)).content;return{sha:r.sha,text:Buffer.from(t||'','base64').toString('utf8')}}catch(e){if(e.status==404)return null;throw e}};

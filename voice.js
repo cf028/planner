@@ -22,6 +22,7 @@ const nextLift=(c)=>{const S=C.nextDay(c),L=c.st('lifts').log?.[c.today]?.sets||
 const RCP=c=>{const r=c.st('voice').recipes;return Array.isArray(r)?r.map(x=>[x.n,x.t]):Object.entries(r||{})};
 // ---------- one sentence in, one spoken reply out
 function command(c,raw){const orig=String(raw||'').trim().slice(0,8000);let t=digits(orig.toLowerCase().replace(/[’]/g,"'").replace(/^(hey|ok|okay|please|planner|can you|could you|i want to|i'd like to)[, ]+/g,'')).trim(),m;const T=c.today,no=s=>({say:s,ok:false}),yes=s=>({say:s,ok:true});if(!t)return no('I did not catch that.');
+ const mo=g.PlannerMoney?.speak(c,t,orig);if(mo)return mo;
  // questions
  if(/^(what('s| is| are)?|when('s| is)?|how|tell me|read|do i|which|give me|show me|list|help|quiz|next)\b|\?$/.test(t)&&!/^next set/.test(t)){
   if(/^help|what can (i|you)/.test(t))return yes('You can say: what is next, done with a task, add a task tomorrow, log 9000 steps, I ate two tacos, took my creatine, bench 30 for 8, what is my workout, quiz me, or essay due March 5.');
@@ -96,6 +97,8 @@ This private repo is my planner.
 | My history essay is due March 5, worth 20% | history essay due march 5 20% |
 | Dentist Friday 3 to 4 | event dentist friday 3 pm to 4 pm |
 | I am sick, or overwhelmed | sick, or overwhelmed |
+| I spent 12.50 on lunch, or split it with Sam | spent 12.50 on lunch, or spent 60 on dinner split with Sam |
+| How much can I spend? | how much can i spend, then read me the reply |
 | Quiz me | quiz me, then read me the reply. Send "answer b" with my choice |
 
 **When I show you my work** (a page of notes, a problem set, a syllabus): read the image, then create an issue whose body starts with \`work\`, the course name and a colon, followed by an accurate transcription. For a syllabus, send one line per dated item, like \`CHEM 101 midterm due october 12 25%\`. Mark anything you cannot read as [unclear]. Do not guess.

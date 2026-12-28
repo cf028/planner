@@ -18,6 +18,7 @@
 | Tick a weekly outcome | 4 |
 | Reach 40%, 60% or 100% of your steps | 1, 2 or 4 |
 | Reach your water goal | 1 |
+| Log a purchase, or tap **Nothing spent today** | 1 |
 | Tick every meal you planned | 2 |
 | Finish a trip down the study mine, twice a day at most | 3 |
 
@@ -46,6 +47,18 @@ You can log sets with the coach or type them in. On the body map, a muscle is on
 ## Food
 
 Set allergies and food rules at the top of the Kitchen, and type anything else you avoid. Recipes swap or drop what does not fit. Tap a meal in the fridge to change which pan it comes from, or mark it as eating out. You can plan two to six meals a day.
+
+## Money
+
+You can use as much or as little of this page as you like.
+
+- **Log spending** by typing it, like "12.50 lunch". Add "split with Sam" and it tracks what Sam owes you. Tap an entry to fix it.
+- **Free to spend** is what comes in, minus bills, savings and what you have spent. Add your income and bills under **Bills** to see it. With no income added, it uses your budgets.
+- **Savings** has goals, debts and who owes whom.
+- **Accounts** are optional balances you type in. You can also drop in a CSV file from your bank, check each line, and add it.
+- **Other currencies** need a rate, set under **Accounts**. Then "£8 coffee" converts itself.
+
+The planner never connects to your bank. Don't put account or card numbers in it. Entries are saved with the rest of your plan, so they are in your backups, and in your private repo if you sync.
 
 ## Backups
 
