@@ -12,7 +12,7 @@ cd planner
 python3 -m http.server 8000
 ```
 
-Open http://localhost:8000. Opening `index.html` directly won't load the gym sessions, so use the server.
+Open http://localhost:8000. Opening `index.html` directly won't load everything, so use the server.
 
 ## Host your own copy
 
@@ -23,8 +23,10 @@ Open http://localhost:8000. Opening `index.html` directly won't load the gym ses
 ## Make a change
 
 1. Make a branch and keep the change small.
-2. Try the sample island, a new plan and a restored backup, on a wide screen and a phone-sized one.
-3. Open a pull request that says what changed and why.
+2. Put planning rules in `core.js`, so the site and the voice helper stay the same.
+3. If you change a script, raise the `?v=` number in `index.html` so browsers fetch the new one.
+4. Try the sample island, a new plan and a restored backup, on a wide screen and a phone-sized one.
+5. Open a pull request that says what changed and why.
 
 Please keep these in place:
 

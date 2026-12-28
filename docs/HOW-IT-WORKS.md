@@ -7,20 +7,30 @@ flowchart LR
   A[start.js<br>setup form] -->|new plan| B[host.js<br>storage and sync]
   B <--> C[(This browser)]
   B <-.->|optional| D[(Your private repo)]
-  B <--> E[index.html + extras.js<br>pages]
-  E --> F[island.js<br>3D island]
-  B -.->|optional, your key| G[Claude API]
+  B <--> E[index.html and page files]
+  E --> F[core.js<br>planning rules]
+  E --> I[island.js<br>3D island]
+  D <-.-> H[connect/run.js<br>GitHub Action]
+  H --> F
+  J[Muse or another assistant] <-.-> D
 ```
 
 | File | What it does |
 |---|---|
+| `core.js` | The rules, with no screen code: daily schedule, study planning, workouts, food words |
+| `voice.js` | Turns plain sentences into changes, and writes the spoken summary |
 | `index.html` | Layout, styles, the Today and Island pages, shared code |
-| `start.js` | Welcome screen, setup form, plan builder and sample island |
+| `start.js` | Welcome screen, setup form, plan builder, new stretches and the sample island |
 | `host.js` | Saving, sync, backups, Claude and Site settings |
-| `extras.js` | Body, Kitchen, School and Plan pages |
+| `time.js`, `calendar.js` | Plan page, calendar files and Google Calendar |
+| `train.js` | Body page, body map and the coach |
+| `food.js` | Kitchen |
+| `extras.js` | School page and the steps and water trackers |
+| `help.js`, `talk.js`, `shop.js` | Getting back on track, hands-free mode, paint shop |
 | `island.js` | The voxel island, drawn with three.js |
-| `gym.json`, `coach.mp3` | The three gym sessions and the coach's voice |
-| `mammoth.js`, `vendor/` | Third-party libraries and fonts |
+| `connect/run.js` | The optional helper that runs in your private repo |
+| `config.js` | An optional Google client ID |
+| `coach.mp3`, `coach2.mp3` | The coach's voice. The `.json` files say where each line starts |
 
 ## The data
 
@@ -36,7 +46,9 @@ A plan is a set of small documents, each with a path. A backup is all of them in
 | `state/settings` | Start date, day off, goals for steps and water, which pages are on |
 | `state/goals`, `state/courses`, `state/deadlines` | Goals, classes, dated work and grades |
 | `state/meals`, `state/lifts`, `state/cards`, `state/study`, `state/game` | Menus, gym log, study questions and crates |
-| `checkins/<month>` | Steps, water, meals, sleep and notes by day |
+| `state/schedule`, `state/events` | Weekly commitments, preferences and one-time events |
+| `state/train`, `state/supps` | Training choices and supplements |
+| `checkins/<month>` | Steps, water, meals, supplements, sleep and notes by day |
 | `desk/<id>` | Feedback from the school desk |
 
 A task looks like `{ "t": "title", "a": "study", "m": 60, "must": true, "done": false }`. Removed tasks are marked `gone`, not deleted.
@@ -47,14 +59,31 @@ Each change is saved in the browser first and added to a queue. A few seconds la
 
 ## Design choices
 
-- **Main quests are capped at three a day**, not counting one-time setup tasks, so a day looks doable.
+- **Main quests are capped at three a day** at setup, so a day looks doable. Dated study work can add more.
 - **Every fifth week is lighter.**
-- **No streaks.** Missing a day costs nothing, and there are steps for getting back on track.
+- **No streaks.** Missing a day costs nothing.
 - **Study questions are spaced.** A right answer comes back after 1, 3, 7, 16 and then 35 days. A wrong one comes back tomorrow.
 - **Meal portions** use the Mifflin-St Jeor estimate plus an allowance for steps and training. They aim to keep an adult's weight steady. They are never set below 1,700 calories a day at setup, and the app shows portions, not calories.
+
+## The research behind it
+
+These are general findings, turned into simple rules. They are not medical advice.
+
+| Rule in the planner | Based on |
+|---|---|
+| Each muscle has a weekly target in sets. Helper muscles count for half | [Pelland and others](https://sportrxiv.org/index.php/server/preprint/view/460), [Schoenfeld and others, 2017](https://pubmed.ncbi.nlm.nih.gov/27433992/) |
+| Adding reps or adding weight both count as progress | [Plotkin and others, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9528903/) |
+| "Keep what I have" uses about a third of the sets at the same weight | [Bickel and others, 2011](https://pubmed.ncbi.nlm.nih.gov/21131862/), [Spiering and others, 2021](https://pubmed.ncbi.nlm.nih.gov/33629972/) |
+| Protein is spread across the day | [Schoenfeld and Aragon, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/) |
+| Pre-workout is skipped when bedtime is too close | [Gardiner and others, 2023](https://pubmed.ncbi.nlm.nih.gov/36870101/) |
+| Study is spread over many days, not packed in at the end | [Cepeda and others, 2008](https://pubmed.ncbi.nlm.nih.gov/19076480/) |
+
+Iron is placed away from calcium, zinc and caffeine. Vitamin D and omega-3 go with a meal that has some fat.
 
 ## Security
 
 - Tokens and API keys stay in the browser's local storage and are sent only to GitHub or Anthropic. Anyone who can use that browser profile could read them, so don't add them on a shared computer.
-- A content security policy limits network requests to this site, `api.github.com` and `api.anthropic.com`.
+- A content security policy limits network requests to this site, GitHub, Anthropic and Google Calendar.
+- The Google access token is kept in memory and is gone when the tab closes.
+- The GitHub helper refuses to run in a public repo.
 - Anything a person types or Claude writes is escaped before it is shown.

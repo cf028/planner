@@ -14,23 +14,27 @@ A planner that plays like a game. You say what you are working on, it builds a d
 
 | It asks for | Needed? |
 |---|---|
-| Start date, length, weekly day off, time per day | Yes, and all are filled in for you |
+| Start and end dates, weekly day off, time per day | Yes, and all are filled in for you |
+| When you wake, sleep, work and have class | Optional, but the schedule is better with it |
 | Which parts you want: School, Fitness, Meals, Life | At least one, or a goal of your own |
-| Your own goals and how often you want to work on them | Optional |
-| Your classes | Only for School |
-| Gym sessions, lifting experience, step goal | Only for Fitness |
-| Age, height, weight, diet | Only for Meals, to size the recipes |
+| Classes, and hours of homework and reading | Only for School |
+| Training goal, parts to bring up, days, equipment | Only for Fitness |
+| Allergies and food rules, age, height, weight | Only for Meals |
+| Supplements you already take | Optional |
 
 ![The setup form](docs/setup.jpg)
 
 ## What it does
 
-- **Today:** a few main quests, some side quests, steps, water and a quick check-in.
-- **Body:** three gym sessions with sets, reps, how-to pictures and a voice coach.
-- **Kitchen:** pick your ingredients and get full recipes, portions and a shopping list.
-- **School:** grades, projections, syllabus dates and a study game that brings back what you missed.
-- **Plan:** every week and goal in one place.
-- **Island:** landmarks, creatures and finds you have earned.
+- **Today:** main quests, side quests and your day by the hour, with real ways back when something goes wrong.
+- **Body:** workouts built around your goal and the muscles you want to bring up. Log reps and weight, get the next weight suggested, and watch a body map fill in. A coach talks you through it.
+- **Kitchen:** recipes and a shopping list that follow your allergies and food rules, from vegan to kosher to nut-free.
+- **School:** grades, syllabus dates and a study game. Study time is booked backwards from every exam, paper, reading and problem set.
+- **Plan:** a calendar that fits study, meals, training and supplements around your own events. It reads and writes calendar files, and can sync with Google Calendar.
+- **Island:** landmarks, creatures and a paint shop. Each new stretch gets an island with a different look.
+- **Talk to it:** ask what is next, tick things off or log a set by voice, through earbuds or glasses.
+
+![A week in the planner](docs/plan.jpg)
 
 There are no streaks. If you miss a day, nothing is lost.
 
@@ -43,6 +47,8 @@ There are no streaks. If you miss a day, nothing is lost.
 ## Learn more
 
 - [User guide](docs/GUIDE.md): changing your plan, backups, sync, Claude and fixing problems
+- [Calendars](docs/CALENDAR.md): Google Calendar, Apple Calendar and Outlook
+- [Glasses and assistants](docs/GLASSES.md): Meta glasses, Muse and hands-free use
 - [How it works](docs/HOW-IT-WORKS.md): the code, the data and the design choices
 - [Contributing](CONTRIBUTING.md): running it on your computer, reporting problems and making changes
 
@@ -50,7 +56,8 @@ There are no streaks. If you miss a day, nothing is lost.
 
 - Recipes and weights are in US units.
 - Meal portions are estimates that aim to keep an adult about the same size. They are not medical advice, and the app does not make weight-loss plans.
-- The gym sessions need a full gym.
+- Workouts, food and supplement timing are general information for healthy adults. Check with a clinician or pharmacist if you have a condition, take medicine or are pregnant.
+- Always read labels if you have an allergy.
 
 ## Credits
 
