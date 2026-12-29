@@ -28,12 +28,16 @@ flowchart LR
 | `purse.js`, `money.js` | Money rules, and the Money page |
 | `extras.js` | School page and the steps and water trackers |
 | `help.js`, `talk.js`, `shop.js` | Getting back on track, hands-free mode, paint shop |
+| `focus.js`, `music.js` | Focus sessions and the music player |
+| `extension/` | The browser extension that blocks other sites |
+| `android/` | The Android timer app, built by GitHub Actions |
 | `recap.js`, `pals.js`, `apps.js` | Weekly recap, friends' islands, applications |
 | `fix.js` | Autocorrect for typed entries |
 | `poses.js` | Start and end poses for the moving exercise pictures |
 | `island.js` | The voxel island, drawn with three.js |
 | `connect/run.js` | The optional helper that runs in your private repo |
 | `config.js` | An optional Google client ID |
+| `music/` | Four beats, generated from code for this planner |
 | `coach.mp3`, `coach2.mp3` | The coach's voice. The `.json` files say where each line starts |
 
 ## The data
@@ -87,6 +91,7 @@ Iron is placed away from calcium, zinc and caffeine. Vitamin D and omega-3 go wi
 
 ## Security
 
+- The browser extension runs a script only on the planner's own address. That page can start, stop and check a session, and nothing else.
 - Tokens and API keys stay in the browser's local storage and are sent only to GitHub or Anthropic. Anyone who can use that browser profile could read them, so don't add them on a shared computer.
 - A content security policy limits network requests to this site, GitHub, Anthropic and Google Calendar.
 - The calendar link and the live island link are secret gists: unlisted, but readable by anyone with the link. The island link holds only the look of the island, a name, and brick counts.

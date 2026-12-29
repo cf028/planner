@@ -39,6 +39,7 @@ Muse can connect to GitHub. The planner keeps a page for it in your private repo
 | Money | Spent 12.50 on lunch. Paid rent. How much can I spend? |
 | Take supplements | Took my creatine |
 | Train | What is my workout? Bench 30 for 8. Next set 7. Finished workout. |
+| Focus (on the page) | Start focusing. Play some music. Stop the music. |
 | Study | Quiz me. Answer B. |
 | Bring in work | Look at a page and say: save this work to chem |
 | Get help | I'm sick. I'm overwhelmed. Replan my week. |

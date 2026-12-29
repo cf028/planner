@@ -33,6 +33,7 @@ A planner that plays like a game. You say what you are working on, it builds a d
 - **Money:** what is free to spend today, budgets, bills, savings goals, debts, shared costs and bank files. No bank login.
 - **Plan:** a calendar that fits study, meals, training and supplements around your own events. It reminds you on your phone through Google, Apple or Outlook calendars. It also tracks internship and job applications.
 - **Island:** landmarks, creatures, a paint shop, a weekly recap, and friends' islands to visit. Each new stretch gets an island with a different look.
+- **Focus and music:** timed sessions that build your island, four lo-fi beats, and optional add-ons that block other sites or pin your phone.
 - **Talk to it:** ask what is next, tick things off or log a set by voice, through earbuds or glasses.
 
 ![A week in the planner](docs/plan.jpg)
@@ -49,6 +50,7 @@ There are no streaks. If you miss a day, nothing is lost.
 
 - [User guide](docs/GUIDE.md): changing your plan, backups, sync, Claude and fixing problems
 - [Calendars](docs/CALENDAR.md): Google Calendar, Apple Calendar and Outlook
+- [Focus and music](docs/FOCUS.md): focus sessions, the browser extension, phones and the beats
 - [Glasses and assistants](docs/GLASSES.md): Meta glasses, Muse and hands-free use
 - [How it works](docs/HOW-IT-WORKS.md): the code, the data and the design choices
 - [Contributing](CONTRIBUTING.md): running it on your computer, reporting problems and making changes
