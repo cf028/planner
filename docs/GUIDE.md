@@ -3,10 +3,31 @@
 ## Changing your plan
 
 - **Tick something off:** tap its words or its box. Tap the plus for more options, like moving it, setting a time or doing just 15 minutes.
+- **Add something:** type it on the Today page, like "laundry tomorrow 30 min" or "history essay due March 5".
 - **Goals:** the Plan page groups them as Now, Steady and Later. Open one to move it.
-- **Your schedule:** the Plan page has your wake and sleep times, commitments, events, and the most you want to study in a day.
+- **Your schedule:** **Set up** on the Plan page has your wake and sleep times, commitments, events, and the most you want to study in a day.
 - **Classes:** add class times and weekly homework or reading hours on the School page.
 - **Dates:** open **The road** on the Plan page to extend this stretch or start a new one. A new stretch keeps your lifts, supplements, study questions and food rules, and gives you a new island.
+
+## When you mistype
+
+The planner fixes close misses in food, spending and tasks, so "Lynch" in the money box becomes "Lunch". It shows what it changed. For spending and tasks, choose **Keep** to put your word back, and it leaves that word alone from then on. Names after "with", "from" or "to" are not touched.
+
+## Calendar
+
+Choose **Day** or **Week**, and tick what you want to see. Tap a block to see it, tick it off or move it. The calendar stays where it was.
+
+## Applications
+
+The Applications tab on the Plan page tracks internships, jobs and scholarships. Add a deadline and it books time to write each one. To bring in a spreadsheet, save it as CSV with a **Company** column. Role, link, deadline and status are read too.
+
+## Weekly recap
+
+From Sunday to Tuesday, the Today page offers a look back at your week. You can make the next one lighter or fuller, and save the recap as a picture. Older weeks are on the Island page.
+
+## Friends' islands
+
+On the Island page, open **Friends** and send your link. Friends see your island, your name, your level and your bricks, and nothing else. A **snapshot** works for everyone. A **live link** keeps up as you build, and needs the private repo below. When you and your friends reach your shared bricks for the week, you each get 25 shells.
 
 ## Bricks
 
@@ -54,9 +75,9 @@ You can use as much or as little of this page as you like.
 
 - **Log spending** by typing it, like "12.50 lunch". Add "split with Sam" and it tracks what Sam owes you. Tap an entry to fix it.
 - **Free to spend** is what comes in, minus bills, savings and what you have spent. Add your income and bills under **Bills** to see it. With no income added, it uses your budgets.
-- **Savings** has goals, debts and who owes whom.
-- **Accounts** are optional balances you type in. You can also drop in a CSV file from your bank, check each line, and add it.
-- **Other currencies** need a rate, set under **Accounts**. Then "£8 coffee" converts itself.
+- **Savings**, **Debts** and **Shared** each have their own tab.
+- **Accounts and files** has optional balances you type in. You can also drop in a CSV file from your bank, check each line, and add it.
+- **Other currencies** need a rate, set under **Accounts and files**. Then "£8 coffee" converts itself.
 
 The planner never connects to your bank. Don't put account or card numbers in it. Entries are saved with the rest of your plan, so they are in your backups, and in your private repo if you sync.
 
@@ -71,7 +92,7 @@ A backup holds everything you have typed in. Treat it as private.
 You need a free GitHub account.
 
 1. [Make a private repo](https://github.com/new?name=planner-data&visibility=private) called `planner-data`.
-2. [Make a token](https://github.com/settings/personal-access-tokens/new?name=Planner+sync&expires_in=366&contents=write). Choose **Only select repositories**, pick `planner-data`, and set **Contents** to **Read and write**.
+2. [Make a token](https://github.com/settings/personal-access-tokens/new?name=Planner+sync&expires_in=366&contents=write). Choose **Only select repositories**, pick `planner-data`, and set **Contents** to **Read and write**. If you want a calendar link or a live island link, also set **Gists** to **Read and write** under **Account permissions**.
 3. In the planner, open **Site settings**, enter the repo as `yourname/planner-data`, paste the token and choose **Connect**.
 4. On your other device, choose **I already have a plan** and enter the same repo and a token.
 

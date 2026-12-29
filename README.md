@@ -26,13 +26,13 @@ A planner that plays like a game. You say what you are working on, it builds a d
 
 ## What it does
 
-- **Today:** main quests, side quests and your day by the hour, with real ways back when something goes wrong.
-- **Body:** workouts built around your goal and the muscles you want to bring up. Log reps and weight, get the next weight suggested, and watch a body map fill in. A coach talks you through it.
+- **Today:** quests or your day by the hour, quick tracking, and real ways back when something goes wrong.
+- **Body:** workouts built around your goal and the muscles you want to bring up, with a moving picture of every exercise. Log reps and weight, get the next weight suggested, and watch a body map fill in. A coach talks you through it.
 - **Kitchen:** recipes and a shopping list that follow your allergies and food rules, from vegan to kosher to nut-free.
 - **School:** grades, syllabus dates and a study game. Study time is booked backwards from every exam, paper, reading and problem set.
 - **Money:** what is free to spend today, budgets, bills, savings goals, debts, shared costs and bank files. No bank login.
-- **Plan:** a calendar that fits study, meals, training and supplements around your own events. It reads and writes calendar files, and can sync with Google Calendar.
-- **Island:** landmarks, creatures and a paint shop. Each new stretch gets an island with a different look.
+- **Plan:** a calendar that fits study, meals, training and supplements around your own events. It reminds you on your phone through Google, Apple or Outlook calendars. It also tracks internship and job applications.
+- **Island:** landmarks, creatures, a paint shop, a weekly recap, and friends' islands to visit. Each new stretch gets an island with a different look.
 - **Talk to it:** ask what is next, tick things off or log a set by voice, through earbuds or glasses.
 
 ![A week in the planner](docs/plan.jpg)

@@ -28,6 +28,9 @@ flowchart LR
 | `purse.js`, `money.js` | Money rules, and the Money page |
 | `extras.js` | School page and the steps and water trackers |
 | `help.js`, `talk.js`, `shop.js` | Getting back on track, hands-free mode, paint shop |
+| `recap.js`, `pals.js`, `apps.js` | Weekly recap, friends' islands, applications |
+| `fix.js` | Autocorrect for typed entries |
+| `poses.js` | Start and end poses for the moving exercise pictures |
 | `island.js` | The voxel island, drawn with three.js |
 | `connect/run.js` | The optional helper that runs in your private repo |
 | `config.js` | An optional Google client ID |
@@ -86,6 +89,8 @@ Iron is placed away from calcium, zinc and caffeine. Vitamin D and omega-3 go wi
 
 - Tokens and API keys stay in the browser's local storage and are sent only to GitHub or Anthropic. Anyone who can use that browser profile could read them, so don't add them on a shared computer.
 - A content security policy limits network requests to this site, GitHub, Anthropic and Google Calendar.
+- The calendar link and the live island link are secret gists: unlisted, but readable by anyone with the link. The island link holds only the look of the island, a name, and brick counts.
+- Anything read from a friend's link is checked and escaped before it is shown.
 - The Google access token is kept in memory and is gone when the tab closes.
 - The GitHub helper refuses to run in a public repo.
 - Anything a person types or Claude writes is escaped before it is shown.
