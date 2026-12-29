@@ -29,6 +29,10 @@ From Sunday to Tuesday, the Today page offers a look back at your week. You can 
 
 On the Island page, open **Friends** and send your link. Friends see your island, your name, your level and your bricks, and nothing else. A **snapshot** works for everyone. A **live link** keeps up as you build, and needs the private repo below. When you and your friends reach your shared bricks for the week, you each get 25 shells.
 
+## Focus and music
+
+Press **Start focusing** on Today for a timed session, or **Music** at the top for a lo-fi beat. [Focus and music](FOCUS.md) covers blocking other sites and locking your phone.
+
 ## Bricks
 
 | What you do | Bricks |
@@ -39,6 +43,7 @@ On the Island page, open **Friends** and send your link. Friends see your island
 | Tick a weekly outcome | 4 |
 | Reach 40%, 60% or 100% of your steps | 1, 2 or 4 |
 | Reach your water goal | 1 |
+| Focus for 25 minutes, four times a day at most | 1 |
 | Log a purchase, or tap **Nothing spent today** | 1 |
 | Tick every meal you planned | 2 |
 | Finish a trip down the study mine, twice a day at most | 3 |

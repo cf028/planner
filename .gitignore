@@ -2,3 +2,6 @@
 planner.json
 planner-backup*.json
 .env
+android/.gradle/
+android/build/
+android/app/build/

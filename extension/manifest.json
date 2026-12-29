@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Island Focus",
+  "version": "1.0.0",
+  "description": "Blocks other sites while you focus. Works with Island planner, or on its own.",
+  "homepage_url": "https://github.com/cf028/planner/blob/main/docs/FOCUS.md",
+  "minimum_chrome_version": "110",
+  "permissions": ["storage", "alarms", "tabs"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_title": "Island Focus" },
+  "options_page": "options.html",
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "content_scripts": [{ "matches": ["https://cf028.github.io/planner/*"], "js": ["page.js"], "run_at": "document_start" }]
+}
