@@ -8,13 +8,13 @@
 <meta property="og:title" content="Island planner">
 <meta property="og:description" content="Plan your next few months like a game.">
 <meta property="og:image" content="https://cf028.github.io/planner/docs/island.jpg">
-<script src="config.js?v=4"></script>
-<script src="core.js?v=4"></script>
-<script src="purse.js?v=4"></script>
-<script src="fix.js?v=4"></script>
-<script src="voice.js?v=4"></script>
-<script src="host.js?v=4"></script>
-<script src="start.js?v=4"></script>
+<script src="config.js?v=5"></script>
+<script src="core.js?v=5"></script>
+<script src="purse.js?v=5"></script>
+<script src="fix.js?v=5"></script>
+<script src="voice.js?v=5"></script>
+<script src="host.js?v=5"></script>
+<script src="start.js?v=5"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="vendor/fonts.css">
 <style>
@@ -40,13 +40,14 @@ button,input,select,textarea{font:inherit;color:inherit}
 .bar{height:16px;background:var(--soft);border-radius:9px;overflow:hidden;margin:7px 0 5px}.bar i{display:block;height:100%;background:var(--sun);border-radius:9px;transition:width .5s}
 .ic{display:flex;flex-direction:column;gap:8px;pointer-events:auto;align-items:flex-end}
 .chip{background:var(--bg);border:0;border-radius:14px;min-height:44px;padding:8px 13px;font-weight:800;box-shadow:0 4px 0 #0b2b4030;cursor:pointer;white-space:nowrap;display:flex;align-items:center;text-decoration:none;color:var(--ink)}
+#isle.sm .ic{gap:5px}#isle.sm .chip{min-height:37px;padding:4px 12px;font-size:14.5px;border-radius:12px;box-shadow:0 3px 0 #0b2b4030}
 #bub{position:absolute;inset:auto 0 14px;margin:auto;width:fit-content;max-width:90%;background:var(--bg);border-radius:14px;padding:8px 14px;font-weight:700;display:none}
 nav{background:var(--bg);border-bottom:2px solid var(--line)}nav .in{display:flex;overflow-x:auto;gap:4px;padding-block:8px;scrollbar-width:none}
 nav a,nav a:visited{flex:none;color:var(--ink);text-decoration:none;padding:9px 14px;border-radius:12px;font-weight:800;min-height:44px}
 nav a{display:grid;justify-items:center;padding:4px 12px;font-size:14px;line-height:1.2}nav img{width:44px;height:44px;object-fit:contain;transition:transform .2s}nav a:hover img,nav a.on img{transform:translateY(-3px) scale(1.12)}nav a.on span{box-shadow:0 3px 0 var(--act)}nav a:not(:has(img)){align-content:center}
 @media(max-width:560px){nav .in{padding-inline:6px;justify-content:space-between;gap:0}nav a{padding:4px 2px;font-size:12.5px;flex:1}nav img{width:34px;height:34px}#isle{height:340px}.card{width:calc(100% - 112px)}.chip{font-size:14px;padding:6px 11px}#isle.sm{height:178px}.hud{inset:10px 0 auto}.card{padding:9px 13px}.sm .ic{display:none}}
 </style>
-<header><div id="isle"><div class="hud"><div class="in"><div class="card"><h1 id="hd">Your island</h1><p id="sub">Loading your plan.</p><div class="bar"><i id="pb" style="width:0"></i></div><p id="bl"></p></div><div class="ic"><a class="chip" href="#collection" id="lv">Level 1</a><button class="chip" data-a="snd" id="sn" aria-pressed="true">Sound</button><button class="chip" data-a="talk" id="tk">Talk to it</button></div></div></div><div id="bub" role="status"></div></div></header><nav aria-label="Sections"><div class="in" id="nav"></div></nav>
+<header><div id="isle"><div class="hud"><div class="in"><div class="card"><h1 id="hd">Your island</h1><p id="sub">Loading your plan.</p><div class="bar"><i id="pb" style="width:0"></i></div><p id="bl"></p></div><div class="ic"><a class="chip" href="#collection" id="lv">Level 1</a><button class="chip" data-a="snd" id="sn" aria-pressed="true">Sound</button><button class="chip" data-a="mus0" id="mu" aria-expanded="false">Music</button><button class="chip" data-a="talk" id="tk">Talk to it</button></div></div></div><div id="bub" role="status"></div></div></header><nav aria-label="Sections"><div class="in" id="nav"></div></nav>
 <style>
 main{padding-block:26px 70px}
 .cols{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:34px;align-items:start}
@@ -76,7 +77,7 @@ input[type=range][type=range]{appearance:none;border:0;padding:0;background:none
 .ck i{width:24px;height:24px;border-radius:7px;border:2px solid var(--c,var(--act));display:grid;place-items:center}
 .tkr{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;width:100%;min-height:44px;border:0;background:none;padding:4px 0;text-align:start;cursor:pointer}.tkr i{width:24px;height:24px;border-radius:7px;border:2px solid var(--c,var(--act));display:grid;place-items:center;justify-self:center}.tkr[aria-checked=true] span{color:var(--mut);text-decoration:line-through}
 .roadg{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:0 26px}.roadg .op,.roadg h3{grid-column:1/-1}
-.pills{display:flex;flex-wrap:wrap;gap:8px}.pills button{border:2px solid var(--line);background:var(--field);border-radius:999px;padding:7px 14px;min-height:44px;font-weight:700;cursor:pointer}.pills button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#3b2a00}
+.pills{display:flex;flex-wrap:wrap;gap:8px}.pills button{border:2px solid var(--line);background:var(--field);border-radius:999px;padding:7px 14px;min-height:44px;font-weight:700;cursor:pointer}.pills .fcgo{margin-left:auto;background:var(--act);border-color:var(--act);color:var(--acttx)}.pills button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#3b2a00}
 .chk{display:grid;grid-template-columns:26px minmax(0,1fr);gap:8px;align-items:start;font-weight:400;padding:7px 0;margin:0;cursor:pointer;break-inside:avoid;border-bottom:1px solid var(--line)}.chk input{width:22px;height:22px;accent-color:var(--act);margin:1px 0 0}.chk:has(:checked) span{color:var(--mut);text-decoration:line-through}
 button.bx{border:0;border-bottom:4px solid light-dark(#aecbd8,#122438);width:100%;cursor:pointer;font-weight:700}
 .move .mt b{font-size:inherit}.bmap{width:100%;max-width:330px;display:block;margin:0 auto 8px}.hwf{display:grid;grid-template-columns:210px minmax(0,1fr);gap:18px;align-items:center;margin-bottom:12px}.hwf .fig{width:100%;height:auto;aspect-ratio:1}.hwf .bmap{max-width:190px;margin:0}@media(max-width:560px){.hwf{grid-template-columns:150px minmax(0,1fr);gap:12px}}.fig.mini{display:grid;place-items:center;padding:4px}.fig.mini .bmap{margin:0}.key{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;margin:0 0 10px;justify-content:center}.key span{display:flex;align-items:center;gap:5px}.key i{width:14px;height:14px;border-radius:4px}
@@ -166,7 +167,7 @@ function score(){const W=wks(),R=W.map(w=>{let e=0,p=0;for(const d in S.weeks[w]
  return{w,e,t:Math.max(3,Math.ceil(p*.7))}});
  let pool=R.reduce((s,r)=>s+Math.max(0,r.e-r.t),0);const cur=Math.max(0,W.indexOf(mon(clamp(today()))));R.forEach((r,i)=>{r.h=Math.min(r.e,r.t);if(i<cur&&r.h<r.t&&pool){const g=Math.min(pool,r.t-r.h);r.h+=g;pool-=g}r.p=r.h/r.t});
  const total=R.reduce((s,r)=>s+r.e,0),lv=Math.floor(Math.sqrt(total/12))+1;return{R,cur,total,lv,next:12*lv*lv}}
-function dayBricks(d,c){let n=0;const st=+c.steps||0,goal=+S.settings.steps||20000;n+=st>=goal?4:st>=goal*.6?2:st>=goal*.4?1:0;if(c.money)n+=1;if((+c.water||0)>=(+S.settings.water||80))n+=1;if((S.settings.slots||['b','l','d','s']).every(k=>c.meals?.[k]))n+=2;n+=3*Math.min(2,+S.study.runs?.[d]||0);return n}
+function dayBricks(d,c){let n=0;const st=+c.steps||0,goal=+S.settings.steps||20000;n+=st>=goal?4:st>=goal*.6?2:st>=goal*.4?1:0;if(c.money)n+=1;if((+c.water||0)>=(+S.settings.water||80))n+=1;if((S.settings.slots||['b','l','d','s']).every(k=>c.meals?.[k]))n+=2;n+=3*Math.min(2,+S.study.runs?.[d]||0);n+=Math.min(4,Math.floor((+c.focus||0)/25));return n}
 const crates=()=>Object.entries(S.game.crates||{}).sort((a,b)=>a[0]<b[0]?-1:1).map(([d,c])=>({d,...c,label:fd(d)}));
 // Long stretches are split into chapters. Each chapter, and each new stretch, gets its own island look.
 const chap=()=>{const n=wks().length,size=n<=27?Math.max(1,n):Math.ceil(n/Math.ceil(n/18));return{size,base:+S.settings.season||0}},isl=i=>{const c=chap();return(c.base+Math.floor(i/c.size))*100+i%c.size};
@@ -190,7 +191,7 @@ const opts=(o,v)=>o.map(([k,l])=>`<option value="${esc(k)}" ${String(v)==k?'sele
 function row(i,big=true){const k=i.d+'|'+i.id,o=open==k,T=clockOf(i);
  return `<div class="t ${i.must?'big3':''} ${i.done||i.skip?'done':''}" style="--c:var(--${AR[i.a]?i.a:'self'})"><div class="tr"><button class="ck" tabindex="-1" aria-hidden="true" data-on="${!!i.done}" data-a="tick" data-k="${esc(k)}"><i></i></button>
  <button class="tt" role="checkbox" aria-checked="${!!i.done}" data-a="tick" data-k="${esc(k)}"><span>${esc(ttl(i.t))}</span><span class="mt"><b>${AR[i.a]||''}</b>${T?', '+T:''}${i.m?', '+esc(i.m)+' min':''}${i.skip?(i.rain?', rain check':', let go'):''}</span></button><span class="br" aria-label="${bk(i)} bricks">+${bk(i)}</span><button class="more" data-a="open" data-k="${esc(k)}" aria-expanded="${o}" aria-label="Options for ${esc(ttl(i.t))}">${o?'&#8722;':'&#43;'}</button></div>
- ${o?`<div class="ex">${i.n?`<p>${esc(ttl(i.n))}</p>`:''}${edit==k?`${fld('e-t','Task',inp('e-t'))}<div class="g3" style="gap:10px;grid-template-columns:repeat(3,minmax(0,1fr))">${fld('e-m','Minutes',inp('e-m','type="number" min="0"'))}${fld('e-d','Date',inp('e-d','type="date"'))}${fld('e-at','Set time',inp('e-at','type="time"'))}</div><div class="row">${btn('esave','Save changes',`data-k="${esc(k)}"`,'p')}${btn('ecancel','Cancel')}</div>`:`<div class="row">${btn('next','Move to next open day',`data-k="${esc(k)}"`)}${btn('edit','Edit or pick a time',`data-k="${esc(k)}"`)}${btn('short','Do 15 minutes of it',`data-k="${esc(k)}"`)}${btn('must',i.must?'Make it optional':'Mark as important',`data-k="${esc(k)}"`)}${i.must&&!i.done&&!i.skip&&rains(mon(i.d))>0?btn('rain',`Use a rain check (${rains(mon(i.d))} left)`,`data-k="${esc(k)}"`):''}${btn('gone','Remove',`data-k="${esc(k)}"`)}</div>`}</div>`:''}</div>`}
+ ${o?`<div class="ex">${i.n?`<p>${esc(ttl(i.n))}</p>`:''}${edit==k?`${fld('e-t','Task',inp('e-t'))}<div class="g3" style="gap:10px;grid-template-columns:repeat(3,minmax(0,1fr))">${fld('e-m','Minutes',inp('e-m','type="number" min="0"'))}${fld('e-d','Date',inp('e-d','type="date"'))}${fld('e-at','Set time',inp('e-at','type="time"'))}</div><div class="row">${btn('esave','Save changes',`data-k="${esc(k)}"`,'p')}${btn('ecancel','Cancel')}</div>`:`<div class="row">${btn('next','Move to next open day',`data-k="${esc(k)}"`)}${btn('edit','Edit or pick a time',`data-k="${esc(k)}"`)}${i.done||i.skip?'':btn('focus','Focus on this',`data-k="${esc(k)}"`)}${btn('short','Do 15 minutes of it',`data-k="${esc(k)}"`)}${btn('must',i.must?'Make it optional':'Mark as important',`data-k="${esc(k)}"`)}${i.must&&!i.done&&!i.skip&&rains(mon(i.d))>0?btn('rain',`Use a rain check (${rains(mon(i.d))} left)`,`data-k="${esc(k)}"`):''}${btn('gone','Remove',`data-k="${esc(k)}"`)}</div>`}</div>`:''}</div>`}
 let tlk='',tlv=null;const tline=d=>{const c=cx(),k=d+c.now+JSON.stringify([day(d),S.schedule,S.events,S.supps,S.settings.slots,getCk(d)]);if(k!=tlk){tlk=k;tlv=PlannerCore.timeline(c,d)}return tlv};
 const clockOf=i=>{if(view!='today'||i.d!=sel||i.done||i.skip)return'';const b=tline(i.d).blocks.find(b=>b.ref==i.id);return b?PlannerCore.say12(b.a):''};
 const tickrow=(a,x,on,t)=>`<button class="tkr" role="checkbox" aria-checked="${!!on}" data-a="${a}" ${x}><i></i><span>${esc(t)}</span></button>`;
@@ -208,7 +209,7 @@ V.today=()=>{const r=rest(sel),L=items(sel),mn=isMin(sel),show=mn?L.filter(i=>i.
  <div class="two2 pgs"><section class="${pg('day','do')}">${window.PLT?.stretch?.()||''}${fut&&sel==first()?`<p class="note">Your plan starts on ${fd(first(),{weekday:'long',day:'numeric',month:'long'})}. Look around and change anything you like until then.</p>`:''}${dy.note?`<p class="note">${esc(dy.note)}</p>`:''}
  ${rc!==null&&rc<.4&&!r?`<p class="note">The last week got away from you. <button class="lk" data-a="fixweek" style="margin:0">Clear the pile</button> and start fresh today.</p>`:''}${window.PLRecap?.card()||''}
  ${r?`<p class="big" style="margin:8px 0 12px">${esc(r)}</p><p>Nothing is planned or tracked. See you after.</p>`:`${canCrate(sel)?`<div class="crate"><div><h2>Your crate is here</h2><p>You finished what mattered. See what washed ashore.</p></div>${btn('crate','Open it')}</div>`:''}${stormy()}
- <div class="pills" role="group" aria-label="How to show the day" style="margin:0 0 14px"><button data-a="how" data-k="q" aria-pressed="${how=='q'}">Quests</button><button data-a="how" data-k="h" aria-pressed="${how=='h'}">Hour by hour</button></div>
+ <div class="pills" role="group" aria-label="How to show the day" style="margin:0 0 14px"><button data-a="how" data-k="q" aria-pressed="${how=='q'}">Quests</button><button data-a="how" data-k="h" aria-pressed="${how=='h'}">Hour by hour</button>${sel==today()?'<button data-a="focus" class="fcgo">Start focusing</button>':''}</div>
  ${how=='h'?window.PLT?.dayBox?.(sel)||'':`${M.length?`<h3 class="gh">Main quests</h3>${M.map(i=>row(i)).join('')}`:''}${O.length?`<h3 class="gh">Side quests</h3>${O.map(i=>row(i)).join('')}`:''}${show.length?'':'<p>Nothing left here.</p>'}`}
  <div class="qk" style="margin-top:14px"><input id="qa-t" aria-label="Add a task" autocomplete="off" placeholder="Add a task, like laundry tomorrow 30 min" value="${esc(draft['qa-t']??'')}"><button class="b" data-a="qadd">Add</button></div>
  <p style="margin:4px 0 0"><button class="lk" data-a="min">${mn?'Show the full day':'Only show what matters today'}</button></p>`}
@@ -328,8 +329,8 @@ async function boot(h){if(h?.draft){draft=h.draft;view=VIEWS[h.view]?h.view:view
  db.collection('checkins').onSnapshot(s=>{const o={};s.docs.forEach(d=>o[d.id]=d.data());S.checkins=o;if(ready)render()},err)}
 window.PL={act,tabs,tb,pg,tidy,TB,bricks:()=>score().total,cx,commit,replan,hrs,tline,tickrow,sweep,spread,moveItem,lightDay,strip7,isl,chap,recent,isMin,setSel:d=>{sel=d},get,shown,w0,last,mins,pdfOpen,fileText,row,outc,addForm,score,wks,pct,trend,edit:()=>edit,open:()=>open,S,A,V,VIEWS,$,esc,P,iso,plus,mon,gap,fd,AR,save,btn,fld,inp,opts,say,today,clamp,first,items,day,rest,getCk,openDay,addItem,patchItem,dls,ding,fly,prize,score,draft:()=>draft,clr,v,render,sample:()=>sample,sel:()=>sel,found:()=>found,view:()=>view,GP,target,lbs,addDate,ttl};
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
-const js=u=>new Promise((r,j)=>{const s=document.createElement('script');s.src=u+'?v=4';s.onload=r;s.onerror=j;document.body.append(s)});
-['extras.js','poses.js','food.js','train.js','calendar.js','time.js','help.js','talk.js','shop.js','money.js','recap.js','pals.js','apps.js'].reduce((p,f)=>p.then(()=>js(f)),Promise.resolve()).then(()=>render(true)).catch(()=>say('Part of the planner did not load. Reload the page.'));
+const js=u=>new Promise((r,j)=>{const s=document.createElement('script');s.src=u+'?v=5';s.onload=r;s.onerror=j;document.body.append(s)});
+['extras.js','poses.js','food.js','train.js','calendar.js','time.js','help.js','talk.js','shop.js','money.js','recap.js','pals.js','apps.js','music.js','focus.js'].reduce((p,f)=>p.then(()=>js(f)),Promise.resolve()).then(()=>render(true)).catch(()=>say('Part of the planner did not load. Reload the page.'));
 js('vendor/three.min.js').then(()=>js('island.js'))
  .then(()=>{if(!Island.init($('isle')))throw 0;Island.onpick=u=>{const s=score(),b=$('bub');const ch=chap(),gi=u.say?0:u.i+Math.floor(s.cur/ch.size)*ch.size;b.textContent=u.say||(s.R[gi].p>=1?`${Island.name(isl(gi))}, built in the week of ${fd(s.R[gi].w)}.`:`${Island.name(isl(gi))}: ${s.R[gi].h} of ${s.R[gi].t} bricks.`);b.style.display='block';clearTimeout(b.t);b.t=setTimeout(()=>b.style.display='none',3500)};render(true);setInterval(()=>{if(!document.hidden)render()},6e5)}).catch(()=>{$('isle').className='sm';say('The island needs 3D graphics, which this browser has switched off. Your plan still works.',7000)});
 }

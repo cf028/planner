@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Island Focus</title><link rel="stylesheet" href="look.css">
+<style>body{width:310px;padding:18px}h1{font-size:24px}.clk{font:800 58px/1 'Baloo 2';font-variant-numeric:tabular-nums;margin:10px 0 2px}p{margin:6px 0}.r{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 10px}.r .b{padding:8px 4px}.f{display:flex;justify-content:space-between;margin-top:6px}</style>
+<main id="off" hidden><h1>Focus for how long?</h1><div class="r"><button class="b" data-m="25">25 min</button><button class="b" data-m="50">50 min</button><button class="b" data-m="90">90 min</button></div><p class="mut" id="what"></p></main>
+<main id="on" hidden><h1 id="t">Focusing</h1><p class="clk" id="clk"></p><p class="mut">Other sites are blocked until then.</p><p id="wait" role="status"></p><button class="b p" id="keep" hidden>Keep going</button> <button class="lk" id="end">End early</button></main>
+<div class="f"><button class="lk" id="home">Open the planner</button><button class="lk" id="opt">Choose sites</button></div>
+<script src="rules.js"></script><script src="popup.js"></script></html>
