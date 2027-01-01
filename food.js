@@ -196,8 +196,9 @@ function W(k=wkKey()){const m=S.meals[k]||{},a=auto(k),old=m.p1&&!m.pans?{pans:[
 const SL=[['b','Breakfast'],['s1','Morning snack'],['l','Lunch'],['s','Afternoon snack'],['d','Dinner'],['s2','Evening snack']],slots=()=>SL.filter(x=>(S.settings.slots||['b','l','s','d']).includes(x[0]));
 const ix=d=>(P(d).getDay()+6)%7,panAt=(w,i,k)=>{const g=w.grid[i+k];if(g=='out')return'out';const n=w.pans.length;if(g!==undefined&&g<n)return g;return k=='l'?(i<5?0:2%n):(i<4?1%n:2%n)};
 const at=(w,i,k)=>k=='b'?w.bf[i%w.bf.length]:w.sn[(i+(k=='s1'?1:k=='s2'?2:0))%w.sn.length];
-const lean=(k=mon(today()))=>!!(S.settings.self&&S.settings.lean&&k<=S.settings.lean&&!S.weeks[k]?.deload);
-const kcal=k=>S.weeks[k]?.mode=='hold'?(h=>lean(k)?Math.min(h,Math.max(1700,Math.round(Math.max(h*.9,h-250)/10)*10)):h)(+S.settings.hold||2500):Math.max(1700,Math.round(((+S.settings.kcal||1800)-(20000-(+S.settings.stepAvg||20000))*.038)/10)*10),prot=()=>+S.settings.protein||140;
+const lean=(k=mon(today()))=>!!(S.settings.self&&S.settings.lean&&k<=S.settings.lean&&!S.weeks[k]?.deload&&!window.PLB?.pause());
+const trim=h=>S.train?.goal=='lose'?Math.max(h*.85,h-350):Math.max(h*.9,h-250);
+const kcal=k=>S.weeks[k]?.mode=='hold'?(h=>lean(k)?Math.min(h,Math.max(1700,Math.round(trim(h)/10)*10)):h)(+S.settings.hold||2500):Math.max(1700,Math.round(((+S.settings.kcal||1800)-(20000-(+S.settings.stepAvg||20000))*.038)/10)*10),prot=()=>+S.settings.protein||140;
 const add=(a,b,g=100)=>a.map((x,i)=>x+b[i]*g/100),avg=L=>L.length?L.reduce((a,b)=>a.map((x,i)=>x+b[i])).map(x=>x/L.length):[0,0,0,0];
 function boxes(w,k){const sl=slots().map(x=>x[0]),B=sl.includes('b')?avg(w.bf.map(x=>made(BF[x]).m)):[0,0,0,0],sn=avg(w.sn.map(x=>made(SN[x]).m)),ns=sl.filter(x=>x[0]=='s').length,nm_=sl.filter(x=>'ld'.includes(x)).length||1;
  const K=(kcal(k)-B[0]-sn[0]*ns)/nm_,Q=(prot()-B[1]-sn[1]*ns)/nm_;
