@@ -37,7 +37,35 @@ Open **Plan**, **Set up**, then **Add or change parts**. You can add or remove S
 
 - **Only 15 minutes** on the Body page swaps today's workout for its main lifts: two sets each, with a minute of rest. It counts as a full session. You can also make 15 minutes your usual length under **Change my training**.
 - **Still hungry?** in the Kitchen suggests filling foods and makes your portions bigger.
-- **Get toned** is a training goal with its own section on the Body page, under Progress.
+## Body goals
+
+Pick **Get toned** or **Lose weight** as your training goal. The Body page then shows one box with your wins, your goal and what works. Everything in it is optional:
+
+- **Weight:** type it there or under **Track** on Today. Watch the seven-day average, not one morning.
+- **Smart scale numbers:** body fat, muscle and the rest, from a Renpho or any other scale.
+- **Smaller portions:** up to 12 weeks at a time. You can go back to full portions whenever you like.
+
+Weight never earns or costs bricks. **Hide weight** puts it away and keeps the numbers.
+
+## Safety limits
+
+The planner asks for an age first, because it decides what is offered:
+
+| Who | What changes |
+|---|---|
+| Under 14 | School, money, life and your own goals only. No fitness, meals, health tracking, friends or AI features. |
+| 14 to 17 | Workouts use lighter weights and 8 or more reps. No meal portions, weight tracking, adult supplements or AI features. Weight loss is offered only at or above the 95th percentile for age and sex. Even then it covers activity and sleep, never eating less. |
+| 18 and over | Weight loss is offered from a BMI of 25, with a short health check first. Below that, **Get toned** is the goal to pick. |
+
+Portions go back to full size by themselves if weight drops too fast, at the goal weight, and during a sports season. The planner takes your word for your age and answers. It is not medical advice.
+
+## Sports
+
+Under Fitness, say which sport you play, your practice and game days, and whether you are in season. Practices and games go on your calendar. Strength sessions avoid game days and the day before. In season they are short, two a week at most. Meals and water go up to cover the training.
+
+## Check in
+
+Besides sleep and energy, you can log how many caffeinated drinks you had and when the last one was. If it was within 8 hours of your bedtime, the planner tells you.
 
 ## Focus and music
 
@@ -58,7 +86,7 @@ Press **Start focusing** on Today for a timed session, or **Music** at the top f
 | Tick every meal you planned | 2 |
 | Finish a trip down the study mine, twice a day at most | 3 |
 
-A landmark is finished at 70% of the bricks that week could give. Extra bricks go to landmarks you left unfinished. Finishing every main quest in a day opens a crate.
+A landmark is finished at 70% of the bricks that week could give. Extra bricks go to landmarks you left unfinished. Each landmark also has an egg. Finish the landmark, then tap the egg to hatch it. Finishing every main quest in a day opens a crate.
 
 Every brick also earns one shell. Spend shells in the paint shop on the Island page to recolour your house and finished landmarks. Spending never lowers your bricks or level.
 
