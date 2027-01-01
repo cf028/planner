@@ -72,7 +72,8 @@ Each change is saved in the browser first and added to a queue. A few seconds la
 - **Every fifth week is lighter.**
 - **No streaks.** Missing a day costs nothing.
 - **Study questions are spaced.** A right answer comes back after 1, 3, 7, 16 and then 35 days. A wrong one comes back tomorrow.
-- **Meal portions** use the Mifflin-St Jeor estimate plus an allowance for steps and training. They aim to keep an adult's weight steady. They are never set below 1,700 calories a day at setup, and the app shows portions, not calories.
+- **Meal portions** use the Mifflin-St Jeor estimate plus an allowance for steps and training. They aim to keep an adult's weight steady. They are never set below 1,700 calories a day at setup, and the app shows portions, not calories. With the **Get toned** goal, an adult can choose portions about a tenth smaller, and never below 1,700 calories. It lasts up to 12 weeks, pauses in lighter weeks, and is not offered under 18 or below a BMI of about 21.5.
+- **A plan can change while it runs.** Each generated task is tagged with the part it came from. Adding or removing a part replaces only its unfinished tasks from today on.
 
 ## The research behind it
 

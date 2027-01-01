@@ -29,6 +29,16 @@ From Sunday to Tuesday, the Today page offers a look back at your week. You can 
 
 On the Island page, open **Friends** and send your link. Friends see your island, your name, your level and your bricks, and nothing else. A **snapshot** works for everyone. A **live link** keeps up as you build, and needs the private repo below. When you and your friends reach your shared bricks for the week, you each get 25 shells.
 
+## Change what is in your plan
+
+Open **Plan**, **Set up**, then **Add or change parts**. You can add or remove School, Fitness, Meals, Money and Life, and change your goals, classes, training days and day off. Changes start today. Finished tasks, logs and bricks stay. If you remove a part, you can add it back later.
+
+## Short on time or still hungry
+
+- **Only 15 minutes** on the Body page swaps today's workout for its main lifts: two sets each, with a minute of rest. It counts as a full session. You can also make 15 minutes your usual length under **Change my training**.
+- **Still hungry?** in the Kitchen suggests filling foods and makes your portions bigger.
+- **Get toned** is a training goal with its own section on the Body page, under Progress.
+
 ## Focus and music
 
 Press **Start focusing** on Today for a timed session, or **Music** at the top for a lo-fi beat. [Focus and music](FOCUS.md) covers blocking other sites and locking your phone.
