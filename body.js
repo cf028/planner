@@ -9,7 +9,7 @@ const rate=()=>{const W=L.lbs(),z=X()?.avg(today()),o=W.filter(x=>gap(x.d,today(
 // Full portions come back by themselves at the goal, in season, or when weight is dropping too fast
 const pause=()=>there()||inSeason()||rate()>(cf().goal=='lose'?1.35:1.05);
 const sport=t=>{const s=t.sport;if(!s?.k)return'';const n=esc(s.name||C.SPORTS[s.k]?.[0]||'your sport');return s.season=='in'?`<p class="sm mut" style="margin:0 0 12px">In season for ${n}: short strength work, two sets each. Practice does the rest, and nothing heavy lands on game day or the day before.</p>`:`<p class="sm mut" style="margin:0 0 12px">Off season for ${n}: this is the time to build. <button class="lk" data-a="bsport" style="padding:0;min-height:0">Season started?</button></p>`};A.bsport=()=>PLStart.edit('gym',true);
-const ageAsk=()=>S.settings.self&&!L.band()&&!window.PLH?.isDemo?.()?`<section class="box"><h2>How old are you?</h2><p>It keeps workouts and goals right for you.</p>${btn('bage','Add my age','','p')}</section>`:'';A.bage=()=>PLStart.edit();
+const ageAsk=()=>S.settings.self&&!L.band()&&!window.PLH?.isDemo?.()?`<section class="box"><h2>When is your birthday?</h2><p>It keeps workouts and goals right for you, now and as you get older.</p>${btn('bage','Add my birthday','','p')}</section>`:'';A.bage=()=>PLStart.edit();
 // Portions follow the scale both ways once the average has really moved, about 6 calories a day for each pound
 const drift=()=>{const b=+me().basis||+me().start,w=b&&X()?.avg(today());if(!w||w.n<4||!(age()>=18))return 0;const x=w.v-b;return Math.abs(x)<5?0:Math.round(Math.max(-40,Math.min(40,x))*6.4/10)*10};
 // Level for a month? Say so kindly, and suggest walking before anything else
