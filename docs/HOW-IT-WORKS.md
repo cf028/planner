@@ -31,7 +31,7 @@ flowchart LR
 | `focus.js`, `music.js` | Focus sessions and the music player |
 | `extension/` | The browser extension that blocks other sites |
 | `android/` | The Android timer app, built by GitHub Actions |
-| `body.js` | The optional box for weight, smart measurements and wins |
+| `body.js` | The weight box, and the optional box for a body goal |
 | `skin.js` | The optional skincare routine |
 | `recap.js`, `pals.js`, `apps.js` | Weekly recap, friends' islands, applications |
 | `fix.js` | Autocorrect for typed entries |
