@@ -33,6 +33,7 @@ flowchart LR
 | `android/` | The Android timer app, built by GitHub Actions |
 | `body.js` | The weight box, and the optional box for a body goal |
 | `skin.js` | Skincare ideas and the routine |
+| `coach.js` | The weekly check: pace, plateaus, body fat, recovery and how someone feels |
 | `guide.js` | Supplement ideas by goal, and the safety check |
 | `recap.js`, `pals.js`, `apps.js` | Weekly recap, friends' islands, applications |
 | `fix.js` | Autocorrect for typed entries |
@@ -79,7 +80,12 @@ Each change is saved in the browser first and added to a queue. A few seconds la
 - **Protein depends on the goal.** The base is 1.5 g per kilogram of body weight (1.7 with a sport). Building muscle raises it to about 1.6, toning to about 1.65, and losing fat to about 1.8. Above a BMI of 30 only a quarter of the extra weight counts, since body fat needs little protein. Portions are solved for calories and protein together: losing fat holds calories tightest, building muscle holds protein tightest. Bean and lentil dishes get a second protein, because beans reach the calories before the protein.
 - **The daily target comes first, and every recipe is sized to it.** Each meal gets a share of the day: lunch and dinner the most, snacks the least. Breakfasts and snacks resize too, with a side like yogurt when they fall short. In a test of 325 random menus, diets and meal counts, 98% of days came within 5% of the calorie target and 99% reached at least 95% of the protein. Protein can run over when the target is low, because grains add some.
 - **Portions follow activity.** A new step goal or a different workout week resizes them straight away.
-- **Imported plans can aim for a weekly loss,** up to 2 lb, the top of the range the [CDC](https://www.cdc.gov/healthyweight/losing_weight/) suggests. After about four weeks the planner compares the scale with the pace and corrects the portions a little. Faster loss or lost muscle raises them. There is a floor, so a low step goal slows the loss instead of shrinking meals. At the goal weight, portions switch to holding it.
+- **Fat loss has a pace, and the pace has limits.** Someone's goal weight and end date set the pace, or an imported plan can name one. It never goes above 2 lb a week, the top of the range the [CDC](https://www.cdc.gov/healthyweight/losing_weight/) suggests. It also never goes above what body fat can supply, using about 65 to 80% of the [limit Alpert measured](https://pubmed.ncbi.nlm.nih.gov/15615615/), or above 1.25% of body weight. So it eases as someone gets leaner. In [a trial of athletes](https://www.pubmed.gov/21558571/), losing 0.7% a week was better for muscle and strength than 1.4%.
+- **The weekly check** (`coach.js`) uses three weeks of averages. Too fast, falling lifts or shrinking muscle raises portions. Too slow looks at weigh-ins, steps and sleep first, then trims portions a little, down to a floor. At the floor it suggests walking, measuring, or a steady week.
+- **What matters most** is a choice. Some muscle loss is normal in a deficit. "Slimmer shape" accepts more of it, runs closer to the fat limit, and leans lifting toward shoulders, upper back and glutes. "Keep all my muscle" does the opposite.
+- **It stops** at the goal weight, the end date, or the lean end of healthy body fat: 21% for women and 14% for men, the bottom of the American Council on Exercise fitness range. Home scales can be off by several points.
+- **Lifting follows recovery.** Rising lifts with good sleep add a set to the big lifts. Poor sleep, low energy or falling lifts take one away.
+- **Feeling bad wins.** Dizziness or a missed period pauses fat loss and points to a doctor, because both can be signs of eating too little for the training.
 - **Portions follow the weight average.** If someone logs their weight and the average moves by five pounds or more, portions move with it, in either direction.
 - **One big day changes nothing.** Logged extras never shrink later portions. Cutting back to make up for a day tends to lead to more of them.
 - **Age comes first.** It is stored with the date it was given and never rounded up. Teen cut-offs use the 95th percentile from the CDC 2000 growth charts, read one year ahead so mistakes fall on the safe side.
