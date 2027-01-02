@@ -8,13 +8,13 @@
 <meta property="og:title" content="Island planner">
 <meta property="og:description" content="Plan your next few months like a game.">
 <meta property="og:image" content="https://cf028.github.io/planner/docs/island.jpg">
-<script src="config.js?v=12"></script>
-<script src="core.js?v=12"></script>
-<script src="purse.js?v=12"></script>
-<script src="fix.js?v=12"></script>
-<script src="voice.js?v=12"></script>
-<script src="host.js?v=12"></script>
-<script src="start.js?v=12"></script>
+<script src="config.js?v=13"></script>
+<script src="core.js?v=13"></script>
+<script src="purse.js?v=13"></script>
+<script src="fix.js?v=13"></script>
+<script src="voice.js?v=13"></script>
+<script src="host.js?v=13"></script>
+<script src="start.js?v=13"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="vendor/fonts.css">
 <style>
@@ -231,7 +231,7 @@ V.collection=()=>{const s=score(),I=window.Island,F=S.game.crates||{},cnt={},gol
 const GP=[['','Choose'],['4.3','A+'],['4','A'],['3.7','A-'],['3.3','B+'],['3','B'],['2.7','B-'],['2.3','C+'],['2','C'],['1.7','C-'],['1.3','D+'],['1','D'],['0.7','D-'],['0','F']];
 const lbs=()=>Object.entries(S.body.weights||{}).filter(x=>+x[1]>0).map(([d,v])=>({d,v:+v})).sort((a,b)=>a.d<b.d?-1:1);
 const trend=(L,n)=>{const e=L[n].d,x=L.filter(z=>z.d<=e&&gap(z.d,e)<7);return x.reduce((s,z)=>s+z.v,0)/x.length};
-function target(){const s=S.settings,o=[];if(s.self)return o;let w=+s.start||150,d=w0(),n=0;const g=+s.goal||140,p=Math.min(1,Math.max(.3,+s.pace||.7))/100;while(n++<110){o.push({d,v:w});if(w<=g)break;const m=S.weeks[d]?.mode;if(m!='hold')w=Math.max(g,w*(1-p));d=plus(d,7)}return o}
+function target(){const s=S.settings,o=[];if(s.self)return o;let w=+s.start||150,d=w0(),n=0;const g=+s.goal||140,p=Math.min(1,Math.max(.3,+s.pace||.7))/100;while(n++<110){o.push({d,v:w});if(w<=g)break;const m=S.weeks[d]?.mode;if(m!='hold')w=Math.max(g,w-(window.PLF?.paceAt?.(w)??w*p));d=plus(d,7)}return o}
 function chart(){const e=$('ch');if(!e)return;const w=e.clientWidth||600,h=270,T=target(),L=lbs(),a=T[0].d,z=T[T.length-1].d,X=d=>42+(w-60)*gap(a,d)/gap(a,z),lo=Math.floor((+S.settings.goal||140)/5)*5-5,hi=Math.max(170,...L.map(x=>x.v+2)),Y=v=>14+(h-46)*(hi-v)/(hi-lo);
  let s='';for(let v=lo+5;v<hi;v+=10)s+=`<line x1="42" x2="${w-12}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="4" y="${Y(v)+4}">${v}</text>`;
  const st=w<560?3:2;for(let n=0;n<24;n+=st){const q=P(a),d=iso(new Date(q.getFullYear(),q.getMonth()+(q.getDate()>1&&n?n:n),1));if(d<z&&d>=a.slice(0,8)+'01')s+=`<text x="${Math.max(42,X(d))}" y="${h-8}">${fd(d,{month:'short'})}</text>`}
@@ -337,7 +337,7 @@ async function boot(h){if(h?.draft){draft=h.draft;view=VIEWS[h.view]?h.view:view
  db.collection('checkins').onSnapshot(s=>{const o={};s.docs.forEach(d=>o[d.id]=d.data());S.checkins=o;if(ready)render()},err)}
 window.PL={band,kid,act,tabs,tb,pg,tidy,TB,bricks:()=>score().total,cx,commit,replan,hrs,tline,tickrow,sweep,spread,moveItem,lightDay,strip7,isl,chap,recent,isMin,setSel:d=>{sel=d},get,shown,w0,last,mins,pdfOpen,fileText,row,outc,addForm,score,wks,pct,trend,edit:()=>edit,open:()=>open,S,A,V,VIEWS,$,esc,P,iso,plus,mon,gap,fd,AR,save,btn,fld,inp,opts,say,today,clamp,first,items,day,rest,getCk,openDay,addItem,patchItem,dls,ding,fly,prize,score,draft:()=>draft,clr,v,render,sample:()=>['kid','teen'].includes(band())?null:sample,sel:()=>sel,found:()=>found,view:()=>view,GP,target,lbs,addDate,ttl};
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
-const js=u=>new Promise((r,j)=>{const s=document.createElement('script');s.src=u+'?v=12';s.onload=r;s.onerror=j;document.body.append(s)});
+const js=u=>new Promise((r,j)=>{const s=document.createElement('script');s.src=u+'?v=13';s.onload=r;s.onerror=j;document.body.append(s)});
 ['extras.js','guide.js','poses.js','food.js','train.js','calendar.js','time.js','help.js','talk.js','shop.js','money.js','recap.js','pals.js','apps.js','music.js','focus.js','body.js','skin.js'].reduce((p,f)=>p.then(()=>js(f)),Promise.resolve()).then(()=>render(true)).catch(()=>say('Part of the planner did not load. Reload the page.'));
 js('vendor/three.min.js').then(()=>js('island.js'))
  .then(()=>{if(!Island.init($('isle')))throw 0;Island.onpick=u=>{if(u.hatch)return A.hatch({dataset:{w:u.hatch}});const s=score(),b=$('bub');const ch=chap(),gi=u.say?0:u.i+Math.floor(s.cur/ch.size)*ch.size;b.textContent=u.say||(s.R[gi].p>=1?`${Island.name(isl(gi))}, built in the week of ${fd(s.R[gi].w)}.`:`${Island.name(isl(gi))}: ${s.R[gi].h} of ${s.R[gi].t} bricks.`);b.style.display='block';clearTimeout(b.t);b.t=setTimeout(()=>b.style.display='none',3500)};render(true);setInterval(()=>{if(!document.hidden)render()},6e5)}).catch(()=>{$('isle').className='sm';say('The island needs 3D graphics, which this browser has switched off. Your plan still works.',7000)});

@@ -45,6 +45,7 @@ Weight has its own box at the top of **Progress** on the Body page. Type this mo
 Pick **Get toned** or **Lose fat** as your training goal. Progress then shows one box with your wins, your goal and what works. Everything in it is optional:
 
 - **Smart measurements:** body fat, muscle and the rest, from any smart scale. They sit in the weight box.
+- **Step goal:** tap it under **Track** on Today, or say "change my step goal to 12,000". Portions, recipes and the shopping list follow it. Changing your workout days or minutes does the same.
 - **Meals each day:** pick from two to six, with at least lunch or dinner. Every recipe resizes so the day still meets your protein and portion targets.
 - **Off plan for a day:** log it or leave it. Next week stays the same either way.
 - **Smaller portions:** up to 12 weeks at a time. You can go back to full portions whenever you like.
