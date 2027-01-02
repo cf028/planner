@@ -8,13 +8,13 @@
 <meta property="og:title" content="Island planner">
 <meta property="og:description" content="Plan your next few months like a game.">
 <meta property="og:image" content="https://cf028.github.io/planner/docs/island.jpg">
-<script src="config.js?v=10"></script>
-<script src="core.js?v=10"></script>
-<script src="purse.js?v=10"></script>
-<script src="fix.js?v=10"></script>
-<script src="voice.js?v=10"></script>
-<script src="host.js?v=10"></script>
-<script src="start.js?v=10"></script>
+<script src="config.js?v=11"></script>
+<script src="core.js?v=11"></script>
+<script src="purse.js?v=11"></script>
+<script src="fix.js?v=11"></script>
+<script src="voice.js?v=11"></script>
+<script src="host.js?v=11"></script>
+<script src="start.js?v=11"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="vendor/fonts.css">
 <style>
@@ -337,8 +337,8 @@ async function boot(h){if(h?.draft){draft=h.draft;view=VIEWS[h.view]?h.view:view
  db.collection('checkins').onSnapshot(s=>{const o={};s.docs.forEach(d=>o[d.id]=d.data());S.checkins=o;if(ready)render()},err)}
 window.PL={band,kid,act,tabs,tb,pg,tidy,TB,bricks:()=>score().total,cx,commit,replan,hrs,tline,tickrow,sweep,spread,moveItem,lightDay,strip7,isl,chap,recent,isMin,setSel:d=>{sel=d},get,shown,w0,last,mins,pdfOpen,fileText,row,outc,addForm,score,wks,pct,trend,edit:()=>edit,open:()=>open,S,A,V,VIEWS,$,esc,P,iso,plus,mon,gap,fd,AR,save,btn,fld,inp,opts,say,today,clamp,first,items,day,rest,getCk,openDay,addItem,patchItem,dls,ding,fly,prize,score,draft:()=>draft,clr,v,render,sample:()=>['kid','teen'].includes(band())?null:sample,sel:()=>sel,found:()=>found,view:()=>view,GP,target,lbs,addDate,ttl};
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
-const js=u=>new Promise((r,j)=>{const s=document.createElement('script');s.src=u+'?v=10';s.onload=r;s.onerror=j;document.body.append(s)});
-['extras.js','poses.js','food.js','train.js','calendar.js','time.js','help.js','talk.js','shop.js','money.js','recap.js','pals.js','apps.js','music.js','focus.js','body.js','skin.js'].reduce((p,f)=>p.then(()=>js(f)),Promise.resolve()).then(()=>render(true)).catch(()=>say('Part of the planner did not load. Reload the page.'));
+const js=u=>new Promise((r,j)=>{const s=document.createElement('script');s.src=u+'?v=11';s.onload=r;s.onerror=j;document.body.append(s)});
+['extras.js','guide.js','poses.js','food.js','train.js','calendar.js','time.js','help.js','talk.js','shop.js','money.js','recap.js','pals.js','apps.js','music.js','focus.js','body.js','skin.js'].reduce((p,f)=>p.then(()=>js(f)),Promise.resolve()).then(()=>render(true)).catch(()=>say('Part of the planner did not load. Reload the page.'));
 js('vendor/three.min.js').then(()=>js('island.js'))
  .then(()=>{if(!Island.init($('isle')))throw 0;Island.onpick=u=>{if(u.hatch)return A.hatch({dataset:{w:u.hatch}});const s=score(),b=$('bub');const ch=chap(),gi=u.say?0:u.i+Math.floor(s.cur/ch.size)*ch.size;b.textContent=u.say||(s.R[gi].p>=1?`${Island.name(isl(gi))}, built in the week of ${fd(s.R[gi].w)}.`:`${Island.name(isl(gi))}: ${s.R[gi].h} of ${s.R[gi].t} bricks.`);b.style.display='block';clearTimeout(b.t);b.t=setTimeout(()=>b.style.display='none',3500)};render(true);setInterval(()=>{if(!document.hidden)render()},6e5)}).catch(()=>{$('isle').className='sm';say('The island needs 3D graphics, which this browser has switched off. Your plan still works.',7000)});
 }

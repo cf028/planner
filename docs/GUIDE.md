@@ -52,9 +52,23 @@ Weight never earns or costs bricks. **Hide weight** puts it away and keeps the n
 
 ## Skincare
 
-Choose **Add skincare** under **Track** on Today. You get one morning and one night routine, each ticked in a tap. It starts with the basics, and **Change** lets you list your own products. There is no skin score and no photos.
+Choose **Skincare ideas** under **Track** on Today. Say what you want, like fewer breakouts or less dryness, and how your skin is. It writes a short morning and night routine with at most one treatment, and says how to start it slowly. Tap to tick each one. At eight weeks it asks how your skin is and suggests what to try next. You can list your own products under **Change**. There is no skin score and no photos.
 
 If you get breakouts, turn on **Go easy on breakouts** in the Kitchen's food rules. Recipes swap whey and milk for plant versions and use slower carbs, like brown rice and quinoa. The effect of food on acne is modest, so see a dermatologist if it bothers you.
+
+## Supplements
+
+In the Kitchen, open **Rules and supplements**. Without the Kitchen, it is under **Set up** on the Plan page.
+
+- **Ideas for your goal** starts with food, then lists the few that may help you and what to skip.
+- **Look one up** shows what it does, who it helps, the usual amount and the most in a day.
+- **The check** asks once about medicine, pregnancy and health conditions. It warns you before you add anything that clashes, goes over the daily limit, or needs a blood test first. Give amounts in mg, mcg or IU so it can add them up.
+
+These are general ideas. A pharmacist can check your own list.
+
+## Water
+
+Tap a glass to fill it. **Use liters** switches from ounces, and each glass becomes a quarter of a liter.
 
 ## Safety limits
 
