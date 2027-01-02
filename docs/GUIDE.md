@@ -42,6 +42,12 @@ Open **Plan**, **Set up**, then **Add or change parts**. You can add or remove S
 
 Weight has its own box at the top of **Progress** on the Body page. Type this morning's number, or add a day you missed. The line shows your seven-day average, which is the one to watch.
 
+**This week's check** sits under the weight box. When a plan is set to lose fat, it compares your average with the pace every week, after the first month. It looks at your steps, sleep, lifts and body fat before it touches food, and tells you what it changed and why.
+
+**What matters most?** lets you put shape or muscle first.
+
+Tap **How do you feel?** or say "I feel dizzy" or "I am worn out" to the planner. Lifting gets lighter, portions go up, or fat loss pauses, until you say you feel good.
+
 Pick **Get toned** or **Lose fat** as your training goal. Progress then shows one box with your wins, your goal and what works. Everything in it is optional:
 
 - **Smart measurements:** body fat, muscle and the rest, from any smart scale. They sit in the weight box.
