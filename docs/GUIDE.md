@@ -43,6 +43,7 @@ Pick **Get toned** or **Lose fat** as your training goal. The Body page then sho
 
 - **Weight:** type it there or under **Track** on Today. Watch the seven-day average, not one morning.
 - **Smart measurements:** body fat, muscle and the rest, from any smart scale.
+- **Off plan for a day:** log it or leave it. Next week stays the same either way.
 - **Smaller portions:** up to 12 weeks at a time. You can go back to full portions whenever you like.
 
 Weight never earns or costs bricks. **Hide weight** puts it away and keeps the numbers.
