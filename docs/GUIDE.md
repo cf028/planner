@@ -39,13 +39,19 @@ Open **Plan**, **Set up**, then **Add or change parts**. You can add or remove S
 - **Still hungry?** in the Kitchen suggests filling foods and makes your portions bigger.
 ## Body goals
 
-Pick **Get toned** or **Lose weight** as your training goal. The Body page then shows one box with your wins, your goal and what works. Everything in it is optional:
+Pick **Get toned** or **Lose fat** as your training goal. The Body page then shows one box with your wins, your goal and what works. Everything in it is optional:
 
 - **Weight:** type it there or under **Track** on Today. Watch the seven-day average, not one morning.
-- **Smart scale numbers:** body fat, muscle and the rest, from a Renpho or any other scale.
+- **Smart measurements:** body fat, muscle and the rest, from any smart scale.
 - **Smaller portions:** up to 12 weeks at a time. You can go back to full portions whenever you like.
 
 Weight never earns or costs bricks. **Hide weight** puts it away and keeps the numbers.
+
+## Skincare
+
+Choose **Add skincare** under **Track** on Today. You get one morning and one night routine, each ticked in a tap. It starts with the basics, and **Change** lets you list your own products. There is no skin score and no photos.
+
+If you get breakouts, turn on **Go easy on breakouts** in the Kitchen's food rules. Recipes swap whey and milk for plant versions and use slower carbs, like brown rice and quinoa. The effect of food on acne is modest, so see a dermatologist if it bothers you.
 
 ## Safety limits
 
@@ -54,8 +60,8 @@ The planner asks for an age first, because it decides what is offered:
 | Who | What changes |
 |---|---|
 | Under 14 | School, money, life and your own goals only. No fitness, meals, health tracking, friends or AI features. |
-| 14 to 17 | Workouts use lighter weights and 8 or more reps. No meal portions, weight tracking, adult supplements or AI features. Weight loss is offered only at or above the 95th percentile for age and sex. Even then it covers activity and sleep, never eating less. |
-| 18 and over | Weight loss is offered from a BMI of 25, with a short health check first. Below that, **Get toned** is the goal to pick. |
+| 14 to 17 | Workouts use lighter weights and 8 or more reps. No meal portions, weight tracking, adult supplements or AI features. Fat loss is offered only at or above the 95th percentile for age and sex. Even then it covers activity and sleep, never eating less. |
+| 18 and over | Fat loss is offered from a BMI of 25, with a short health check first. Below that, **Get toned** is the goal to pick. |
 
 Portions go back to full size by themselves if weight drops too fast, at the goal weight, and during a sports season. The planner takes your word for your age and answers. It is not medical advice.
 

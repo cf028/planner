@@ -28,8 +28,9 @@ A planner that plays like a game. You say what you are working on, it builds a d
 
 - **Today:** quests or your day by the hour, quick tracking, and real ways back when something goes wrong.
 - **Body:** workouts from 15 to 90 minutes, built around your goal and the muscles you want to bring up, with a moving picture of every exercise. Log reps and weight, get the next weight suggested, and watch a body map fill in. A coach talks you through it.
-- **Body goals:** optional help with getting toned or losing weight slowly, with room for smart scale numbers.
+- **Body goals:** optional help with getting toned or losing fat slowly, with room for smart measurements.
 - **Sports:** practices, games and seasons, with strength work planned around them.
+- **Skincare:** a simple morning and night routine, if you want one.
 - **Kitchen:** recipes and a shopping list that follow your allergies and food rules, from vegan to kosher to nut-free.
 - **School:** grades, syllabus dates and a study game. Study time is booked backwards from every exam, paper, reading and problem set.
 - **Money:** what is free to spend today, budgets, bills, savings goals, debts, shared costs and bank files. No bank login.
@@ -60,7 +61,7 @@ There are no streaks. If you miss a day, nothing is lost.
 ## Good to know
 
 - Recipes and weights are in US units.
-- Meal portions are estimates that aim to keep an adult about the same size. Adults who choose **Get toned** or **Lose weight** can make portions slightly smaller for up to 12 weeks at a time, if there is room for it at their size. Health features start at 14, and weight loss and portions have age and size limits, listed in the [user guide](docs/GUIDE.md#safety-limits). This is not medical advice.
+- Meal portions are estimates that aim to keep an adult about the same size. Adults who choose **Get toned** or **Lose fat** can make portions slightly smaller for up to 12 weeks at a time, if there is room for it at their size. Health features start at 14, and fat loss and portions have age and size limits, listed in the [user guide](docs/GUIDE.md#safety-limits). This is not medical advice.
 - Workouts, food and supplement timing are general information for healthy adults. Check with a clinician or pharmacist if you have a condition, take medicine or are pregnant.
 - Money tools do the sums on what you type in. They are not financial advice.
 - Always read labels if you have an allergy.
