@@ -32,7 +32,8 @@ flowchart LR
 | `extension/` | The browser extension that blocks other sites |
 | `android/` | The Android timer app, built by GitHub Actions |
 | `body.js` | The weight box, and the optional box for a body goal |
-| `skin.js` | The optional skincare routine |
+| `skin.js` | Skincare ideas and the routine |
+| `guide.js` | Supplement ideas by goal, and the safety check |
 | `recap.js`, `pals.js`, `apps.js` | Weekly recap, friends' islands, applications |
 | `fix.js` | Autocorrect for typed entries |
 | `poses.js` | Start and end poses for the moving exercise pictures |
@@ -106,3 +107,11 @@ Iron is placed away from calcium, zinc and caffeine. Vitamin D and omega-3 go wi
 - The Google access token is kept in memory and is gone when the tab closes.
 - The GitHub helper refuses to run in a public repo.
 - Anything a person types or Claude writes is escaped before it is shown.
+
+### Supplements and skincare
+
+Limits and warnings come from the NIH Office of Dietary Supplements: [iron](https://ods.od.nih.gov/factsheets/Iron-Consumer/), [vitamin D](https://ods.od.nih.gov/factsheets/VitaminD-Consumer/), [calcium](https://ods.od.nih.gov/factsheets/Calcium-Consumer/), [magnesium](https://ods.od.nih.gov/factsheets/Magnesium-Consumer/), [zinc](https://ods.od.nih.gov/factsheets/Zinc-Consumer/), [omega-3](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/), [vitamin C](https://ods.od.nih.gov/factsheets/VitaminC-Consumer/), [vitamin B12](https://ods.od.nih.gov/factsheets/VitaminB12-Consumer/), [multivitamins](https://ods.od.nih.gov/factsheets/MVMS-Consumer/), and [creatine, caffeine and protein](https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-Consumer/). Ashwagandha and probiotics follow [NCCIH](https://www.nccih.nih.gov/health/ashwagandha).
+
+Skincare follows the American Academy of Dermatology: [skin types](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-tips-dermatologists-use), [treatments and how long they take](https://www.aad.org/public/diseases/acne-and-rosacea/how-to-treat-different-types-of-acne), and [pregnancy](https://aad.org/treating-pregnancy).
+
+No clinician has reviewed these rules.
