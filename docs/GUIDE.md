@@ -64,6 +64,27 @@ Choose **Skincare ideas** under **Track** on Today. Say what you want, like fewe
 
 If you get breakouts, turn on **Go easy on breakouts** in the Kitchen's food rules. Recipes swap whey and milk for plant versions and use slower carbs, like brown rice and quinoa. The effect of food on acne is modest, so see a dermatologist if it bothers you.
 
+## Tasks that repeat
+
+Any pattern works. Type it on Today:
+
+- "water plants every 10 days"
+- "laundry every other Sunday until May 1"
+- "club dues on the first Friday of every month"
+- "trash every Monday and Thursday"
+
+Or open any task and choose **Repeat**. **Something else** lets you set the number, days, weeks or months, which weekdays, and when it stops. The full list, with a **Stop** button, is under **Set up** on the Plan page. Each copy is its own task, so you can move or skip one without touching the rest. A copy that lands on your day off moves to the next day.
+
+Classes, shifts and practices can also run every 2 weeks, 3 weeks, or any number you like.
+
+## Movement breaks
+
+**Movement break** on Today gives you a few minutes of play, like a slow motion race or an animal parade. It is there for every age, kids included. Nothing is timed or counted. The first one each day lays a brick.
+
+## Teeth
+
+Choose **Oral health routine** under **Track** on Today. Pick what you want, like fewer cavities or less sensitivity, and it writes a short morning and night routine. **Brush with me** guides you around your mouth for two minutes and ticks it off. One button adds reminders for a new toothbrush every 3 months and a checkup every 6 months. It is hidden for anyone under 14, like the other health sections.
+
 ## Supplements
 
 In the Kitchen, open **Rules and supplements**. Without the Kitchen, it is under **Set up** on the Plan page.
@@ -88,7 +109,7 @@ The planner asks for an age first, because it decides what is offered:
 | 14 to 17 | Workouts use lighter weights and 8 or more reps. No meal portions, weight tracking, adult supplements or AI features. Fat loss is offered only at or above the 95th percentile for age and sex. Even then it covers activity and sleep, never eating less. |
 | 18 and over | Fat loss is offered from a BMI of 25, with a short health check first. Below that, **Get toned** is the goal to pick. |
 
-Portions go back to full size by themselves if weight drops too fast, at the goal weight, and during a sports season. The planner takes your word for your age and answers. It is not medical advice.
+Portions go back to full size by themselves if weight drops too fast, at the goal weight, and during a sports season. The planner takes your word for your birthday and answers, and adjusts by itself as you get older. It is not medical advice.
 
 ## Sports
 

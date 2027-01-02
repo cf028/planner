@@ -34,6 +34,8 @@ flowchart LR
 | `body.js` | The weight box, and the optional box for a body goal |
 | `skin.js` | Skincare ideas and the routine |
 | `coach.js` | The weekly check: pace, plateaus, body fat, recovery and how someone feels |
+| `teeth.js` | The oral health routine and brushing guide |
+| `move.js` | Movement breaks |
 | `guide.js` | Supplement ideas by goal, and the safety check |
 | `recap.js`, `pals.js`, `apps.js` | Weekly recap, friends' islands, applications |
 | `fix.js` | Autocorrect for typed entries |
@@ -124,3 +126,11 @@ Limits and warnings come from the NIH Office of Dietary Supplements: [iron](http
 Skincare follows the American Academy of Dermatology: [skin types](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-tips-dermatologists-use), [treatments and how long they take](https://www.aad.org/public/diseases/acne-and-rosacea/how-to-treat-different-types-of-acne), and [pregnancy](https://aad.org/treating-pregnancy).
 
 No clinician has reviewed these rules.
+
+### Movement breaks
+
+The [CDC](https://www.cdc.gov/physical-activity-basics/guidelines/children.html) suggests at least an hour of activity a day from ages 6 to 17, mostly things kids enjoy. These breaks are play, so under 14s get them without any fitness tracking.
+
+### Teeth
+
+The routine follows the American Dental Association on [home care](https://www.ada.org/resources/ada-library/oral-health-topics/home-care) and [toothbrushes](https://www.ada.org/resources/ada-library/oral-health-topics/toothbrushes), and the [NHS](https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/) on spitting without rinsing and using mouthwash at another time. No dentist has reviewed it.

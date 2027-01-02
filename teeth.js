@@ -1,0 +1,40 @@
+// An optional oral health routine: a few steps morning and night, a two-minute brushing guide, and checkup reminders.
+{
+const L=window.PL,{S,A,esc,plus,save,btn,say,act,render,getCk,ding,today}=L;
+const WN={cav:'Fewer cavities',gums:'Healthier gums',sens:'Less sensitivity',white:'Whiter teeth',breath:'Fresher breath',braces:'Braces or aligners'};
+let gd=false,ed=false,pk=null,tm=null,left=0,who='';
+const cfg=()=>S.settings.teeth||{},on=()=>cfg().on===true,kid=()=>L.kid(),W=()=>pk||cfg().w||[];
+function plan(w){const h=k=>w.includes(k),paste=h('sens')?'toothpaste for sensitive teeth with fluoride':h('gums')?'stannous fluoride toothpaste':h('white')?'whitening toothpaste with fluoride':'fluoride toothpaste';
+ const o={am:[`Brush for 2 minutes with ${paste}`,'Spit, do not rinse'],pm:[h('braces')?'Clean around brackets and between teeth with small brushes':'Clean between your teeth with floss or small brushes',`Brush for 2 minutes with ${paste}`,'Brush or scrape your tongue','Spit, do not rinse'],tips:[]};
+ const T=o.tips;{T.push('Use a soft brush, tilted toward the gums, with light pressure.');
+ if(h('cav'))T.push('Use a fluoride mouthwash at another time, such as after lunch, and wait 30 minutes before you eat or drink.','Keep sweet food and drinks to mealtimes. How often you have sugar matters more than how much.','Ask your dentist about sealants or a stronger fluoride toothpaste.');
+ if(h('gums'))T.push('Gums that bleed a little usually calm down after a week or two of daily cleaning. See a dentist if they do not.');
+ if(h('sens'))T.push('Sensitive toothpaste takes a few weeks to work. Sharp pain in one tooth needs a dentist.');
+ if(h('white'))T.push(L.band()=='teen'?'Ask your dentist before you use strips or gels.':'Toothpaste only lifts surface stains. Strips with peroxide go further, so ask your dentist first, above all if you have fillings, sore gums or are pregnant.','Skip charcoal and lemon juice, because both wear teeth down.',...(h('sens')?['Whitening can make sensitive teeth worse, so calm them first.']:[]));
+ if(h('breath'))T.push('Drink water, and chew sugar-free gum after meals. If it stays, see a dentist, because gums are a common cause.');
+ if(h('braces'))T.push('Brush after meals if you can, and clean aligners with cool water and a soft brush.');
+ T.push('After something sour, like juice or soda, rinse with water and wait half an hour to brush.')}return o}
+const steps=k=>cfg()[k]?.length?cfg()[k]:plan(cfg().w||[])[k];
+const has=q=>Object.values(S.schedule.reps||{}).some(r=>!r.gone&&r.t==q),BR='Swap in a new toothbrush',DT='Book a dental checkup';
+const week=d=>{const X=[0,1,2,3,4,5,6].map(n=>getCk(plus(d,-n)).teeth||{}),a=X.filter(x=>x.am).length,p=X.filter(x=>x.pm).length;return a+p?`In the last seven days: ${a} morning${a==1?'':'s'} and ${p} night${p==1?'':'s'}.${p>=6?' Nights count most, and you are getting them.':''}`:'If you only manage one, make it the night one.'};
+const row=(d,k,n)=>{const y=!!getCk(d).teeth?.[k];return`<button data-a="tht" data-d="${d}" data-k="${k}" aria-pressed="${y}"><i aria-hidden="true"></i><span><b>${n}</b><span>${steps(k).map(esc).join('. ')}</span></span></button>`};
+// Four corners, thirty seconds each
+const Q=['Top right','Top left','Bottom left','Bottom right'],SD=['outside','inside','chewing side'];
+const clockT=()=>{const e=120-left,q=Math.min(3,Math.floor(e/30)),s=Math.min(2,Math.floor(e%30/10));return `<b style="font:800 34px/1.1 'Baloo 2',sans-serif;display:block">${Q[q]}</b><span>${SD[s]}</span><div class="bar" style="height:14px;border-radius:8px;background:var(--bg);overflow:hidden;margin:10px 0 6px"><i style="display:block;height:100%;width:${e/1.2}%;background:var(--career);border-radius:8px"></i></div><span class="sm">${Math.floor(left/60)}:${String(left%60).padStart(2,'0')} left</span>`};
+const stop=()=>{clearInterval(tm);tm=null};
+A.thgo=()=>{stop();left=120;who=new Date().getHours()>=15?'pm':'am';const end=Date.now()+120000;tm=setInterval(()=>{const l=Math.max(0,Math.ceil((end-Date.now())/1000));if(l==left)return;if(l&&Math.floor((120-l)/30)>Math.floor((120-left)/30))ding([660]);left=l;const e=document.getElementById('thc');if(e)e.innerHTML=clockT();if(!l){stop();ding([523,659,784]);tick(today(),who,true);render(true);say('Two minutes done. Spit, and leave the rest on your teeth.')}},250);render(true)};
+A.thend=()=>{stop();render(true)};
+const tick=(d,k,y)=>save('checkins/'+d.slice(0,7),{[d]:{teeth:{[k]:y}}});
+A.tht=e=>{const{d,k}=e.dataset,y=!getCk(d).teeth?.[k];if(y)ding([660,880]);tick(d,k,y);render(true)};
+A.thon=()=>{save('state/settings',{teeth:{on:true}});gd=true;render(true)};A.thoff=()=>{stop();gd=ed=false;save('state/settings',{teeth:{on:false}});render(true);act('Teeth removed.','Undo',()=>{save('state/settings',{teeth:{on:true}});render(true)})};
+A.thgd=()=>{gd=!gd;ed=false;pk=null;render(true)};A.thed=()=>{ed=!ed;gd=false;L.clr('th-am','th-pm');render(true)};
+A.thw=e=>{const k=e.dataset.k,w=[...W()];pk=w.includes(k)?w.filter(x=>x!=k):[...w,k];render(true)};
+A.thuse=()=>{const w=W();save('state/settings',{teeth:{on:true,w,am:[],pm:[]}});gd=false;pk=null;render(true);say('Your routine is set.')};
+A.thsv=()=>{const g=k=>L.v('th-'+k).split(/\n+/).map(x=>x.trim().slice(0,90)).filter(Boolean).slice(0,8);save('state/settings',{teeth:{am:g('am'),pm:g('pm')}});ed=false;L.clr('th-am','th-pm');render(true);say('Saved.')};
+A.threm=()=>{const t=L.clamp(today()),o=[];if(!has(BR)){PLReps.add({t:BR,ev:'3m',from:t,a:'home',m:5});o.push('a new toothbrush every 3 months')}if(!has(DT)){PLReps.add({t:DT,ev:'6m',from:L.openDay(L.clamp(plus(today(),3))),a:'home',m:10});o.push('a checkup every 6 months')}render(true);say(o.length?`Added ${o.join(' and ')}. Ask your dentist how often suits you.`:'Both are already in your plan.',7000)};
+const guide=()=>{const w=W(),o=plan(w);return `<h3 style="margin:10px 0 6px">What would you like?</h3><p class="sm" style="margin:0 0 8px">Pick as many as you want, or none for the basics.</p><div class="pills" style="margin:0 0 12px">${Object.entries(WN).map(([k,l])=>`<button data-a="thw" data-k="${k}" aria-pressed="${w.includes(k)}">${l}</button>`).join('')}</div><div class="note" style="background:var(--field)"><b>Morning, before breakfast if you can</b><ol style="margin:0 0 8px;padding-left:20px">${o.am.map(x=>`<li>${x}</li>`).join('')}</ol><b>Last thing at night</b><ol style="margin:0;padding-left:20px">${o.pm.map(x=>`<li>${x}</li>`).join('')}</ol></div><ul class="sm" style="padding-left:20px">${o.tips.map(x=>`<li>${x}</li>`).join('')}</ul>${btn('thuse','Use this routine','','p')} <button class="lk" data-a="thgd">Close</button><p class="sm mut" style="margin:10px 0 0">Look for the ADA Seal on what you buy. See a dentist for pain, swelling, a loose tooth, or a sore that has not healed in two weeks.</p>`};
+const edit=()=>`<p>One step on each line.</p>${[['am','Morning'],['pm','Night']].map(([k,l])=>L.fld('th-'+k,l,`<textarea id="th-${k}" rows="4" maxlength="500">${esc(L.draft()['th-'+k]??steps(k).join('\n'))}</textarea>`)).join('')}${btn('thsv','Save','','p')} <button class="lk" data-a="thoff">Remove this box</button>`;
+const box=d=>{if(kid())return'';if(!on())return`<p style="margin:0 0 14px"><button class="lk" data-a="thon">Oral health routine</button></p>`;const b=(a,t,o)=>`<button class="lk" data-a="${a}" aria-expanded="${o}" style="margin:0 0 0 14px">${o?'Close':t}</button>`;
+ return`<div class="box"><div class="tkh" style="margin-top:0"><h2>Teeth</h2><span>${b('thgd','Ideas',gd)}${b('thed','Change',ed)}</span></div>${gd?guide():ed?edit():`<div class="skn">${row(d,'am','Morning')}${row(d,'pm','Night')}</div>${tm?`<div class="note" id="thc" style="margin:12px 0 8px;text-align:center" aria-live="off">${clockT()}</div><button class="lk" data-a="thend">Stop</button>`:d==today()?`<p style="margin:12px 0 0">${btn('thgo','Brush with me, 2 minutes')}</p>`:''}<p class="sm mut" style="margin:10px 0 0">${week(d)}</p>${has(BR)&&has(DT)?'':`<button class="lk" data-a="threm">Remind me about a new brush and checkups</button>`}`}</div>`};
+window.PLTeeth={box,plan};
+}
