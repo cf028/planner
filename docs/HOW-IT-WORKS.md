@@ -31,7 +31,8 @@ flowchart LR
 | `focus.js`, `music.js` | Focus sessions and the music player |
 | `extension/` | The browser extension that blocks other sites |
 | `android/` | The Android timer app, built by GitHub Actions |
-| `body.js` | The optional box for weight, scale numbers and wins |
+| `body.js` | The optional box for weight, smart measurements and wins |
+| `skin.js` | The optional skincare routine |
 | `recap.js`, `pals.js`, `apps.js` | Weekly recap, friends' islands, applications |
 | `fix.js` | Autocorrect for typed entries |
 | `poses.js` | Start and end poses for the moving exercise pictures |
@@ -73,7 +74,10 @@ Each change is saved in the browser first and added to a queue. A few seconds la
 - **Every fifth week is lighter.**
 - **No streaks.** Missing a day costs nothing.
 - **Study questions are spaced.** A right answer comes back after 1, 3, 7, 16 and then 35 days. A wrong one comes back tomorrow.
-- **Meal portions** use the Mifflin-St Jeor estimate plus an allowance for steps and training. They aim to keep an adult's weight steady. They are never set below 1,700 calories a day at setup, and the app shows portions, not calories. With **Get toned**, an adult can choose portions about a tenth smaller. With **Lose weight**, it is about 15% at most. Neither goes below 1,700 calories. Smaller portions last up to 12 weeks, pause in lighter weeks, and stop at the goal weight. They are for adults only, from a BMI of 25 for weight loss and 23 for toning, and the lowest goal weight is a BMI of 21.
+- **Meal portions** use the Mifflin-St Jeor estimate plus an allowance for steps and training. They aim to keep an adult's weight steady. They are never set below 1,700 calories a day at setup, and the app shows portions, not calories. With **Get toned**, an adult can choose portions about a tenth smaller. With **Lose fat**, it is about 15% at most. Neither goes below 1,700 calories. Smaller portions last up to 12 weeks, pause in lighter weeks, and stop at the goal weight. They are for adults only, from a BMI of 25 for fat loss and 23 for toning, and the lowest goal weight is a BMI of 21.
+- **Protein depends on the goal.** The base is 1.5 g per kilogram of body weight (1.7 with a sport). Building muscle raises it to about 1.6, toning to about 1.65, and losing fat to about 1.8. Above a BMI of 30 only a quarter of the extra weight counts, since body fat needs little protein. Portions are solved for calories and protein together: losing fat holds calories tightest, building muscle holds protein tightest. Bean and lentil dishes get a second protein, because beans reach the calories before the protein.
+- **Portions follow the weight average.** If someone logs their weight and the average moves by five pounds or more, portions move with it, in either direction.
+- **One big day changes nothing.** Logged extras never shrink later portions. Cutting back to make up for a day tends to lead to more of them.
 - **Age comes first.** It is stored with the date it was given and never rounded up. Teen cut-offs use the 95th percentile from the CDC 2000 growth charts, read one year ahead so mistakes fall on the safe side.
 - **A plan can change while it runs.** Each generated task is tagged with the part it came from. Adding or removing a part replaces only its unfinished tasks from today on.
 
