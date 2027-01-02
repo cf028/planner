@@ -37,12 +37,14 @@ Open **Plan**, **Set up**, then **Add or change parts**. You can add or remove S
 
 - **Only 15 minutes** on the Body page swaps today's workout for its main lifts: two sets each, with a minute of rest. It counts as a full session. You can also make 15 minutes your usual length under **Change my training**.
 - **Still hungry?** in the Kitchen suggests filling foods and makes your portions bigger.
+
 ## Body goals
 
-Pick **Get toned** or **Lose fat** as your training goal. The Body page then shows one box with your wins, your goal and what works. Everything in it is optional:
+Weight has its own box at the top of **Progress** on the Body page. Type this morning's number, or add a day you missed. The line shows your seven-day average, which is the one to watch.
 
-- **Weight:** type it there or under **Track** on Today. Watch the seven-day average, not one morning.
-- **Smart measurements:** body fat, muscle and the rest, from any smart scale.
+Pick **Get toned** or **Lose fat** as your training goal. Progress then shows one box with your wins, your goal and what works. Everything in it is optional:
+
+- **Smart measurements:** body fat, muscle and the rest, from any smart scale. They sit in the weight box.
 - **Off plan for a day:** log it or leave it. Next week stays the same either way.
 - **Smaller portions:** up to 12 weeks at a time. You can go back to full portions whenever you like.
 
